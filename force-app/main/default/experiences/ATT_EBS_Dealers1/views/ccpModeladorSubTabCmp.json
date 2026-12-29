@@ -1,0 +1,70 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "73035766-528a-4a79-b97e-16c71b7c4b2a",
+  "label" : "ccp_modeladorSubTab_cmp",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "187e1a83-78da-4ed2-9224-8b3fd274925b",
+          "columns" : [ {
+            "UUID" : "005bd8ab-8dc4-4588-a5a5-5619df692ecc",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "187e1a83-78da-4ed2-9224-8b3fd274925b",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "isCommunity" : true
+          },
+          "componentName" : "c:ccp_modeladorMainContainer",
+          "id" : "fadb6db3-3326-4e9b-b129-cb72539319f6",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "005bd8ab-8dc4-4588-a5a5-5619df692ecc",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "906bdb4e-82e9-4e97-996c-06e9e8623441",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "ccp_modeladorSubTab_cmp"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "c8e1681b-03fd-44a9-9e63-4d5feb300b27",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e89f79fc-39b3-4409-93b3-cccb5a856ecb",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-ccp-modeladorsubtab-cmp"
+}

@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "0567cbe9-7691-4e68-b3da-d995f4c20b84",
+    "propertyOverrides" : {
+      "activeViewId" : "9b19adf3-b276-4ac8-9498-b2aeef5f5c8f"
+    },
+    "targetId" : "868ec4be-7080-428d-aa04-53cdd8cedfef",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Cliente_Detail_DetallesCuentasFinancieras_Page",
+  "id" : "484e941f-7e0d-4267-bc2d-31a6e2129d09",
+  "type" : "experienceVariation"
+}

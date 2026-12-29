@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "f7bcdec7-ab00-4b31-91d9-c2e17c72a9ca",
+    "propertyOverrides" : {
+      "isVisible" : true
+    },
+    "targetId" : "593984aa-b0d7-4795-9c50-a7bc625c9555",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "DetallesCuentasFinancieras_Editor_de_contenido_enriquecido_1_Component",
+  "id" : "399a28ff-ec2a-43a6-8648-be03134ee26f",
+  "type" : "experienceVariation"
+}

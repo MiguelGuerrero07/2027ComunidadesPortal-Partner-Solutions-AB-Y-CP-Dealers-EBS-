@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "1f5e7c00-95a6-4f0a-a7f3-4daa87d73baa",
+    "propertyOverrides" : {
+      "activeViewId" : "0ede53cb-92b1-4b6b-893c-b323cc2eb8c0"
+    },
+    "targetId" : "27490b23-5987-4ae4-ae3e-36f6302b6758",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Account_Detail_DetallesCuentaSalesforceHoldingAzul_Page",
+  "id" : "bb433107-858a-424b-ba86-6f5d4f2f1df4",
+  "type" : "experienceVariation"
+}

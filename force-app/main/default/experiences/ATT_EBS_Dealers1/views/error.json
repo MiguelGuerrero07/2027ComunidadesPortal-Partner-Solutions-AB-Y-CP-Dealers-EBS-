@@ -1,0 +1,48 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "c166c3f1-6bb1-431c-a32f-9a18359e3c16",
+  "label" : "Error",
+  "regions" : [ {
+    "id" : "93ffc4ce-ca56-4da1-a5a1-7468935fc658",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : " <div class='slds-grid slds-grid--vertical slds-align--absolute-center slds-container--large'>   <div class='slds-align-middle slds-m-bottom--xx-large slds-m-top--xx-large' alt='Page not available'>      <img src='/sfsites/c/img/community/slds/messaging/illustration-page-not-found.png' class='slds-p-horizontal--large'/>   </div>   <h4 class='slds-text-align--center slds-text-heading--large slds-text-color--weak slds-m-bottom--small'>Page not available</h4>    <p class='slds-text-align--center slds-text-heading--medium slds-text-color--weak'>Maybe the page was deleted, the URL is incorrect, or something else went wrong. If you know the page exists but you still can’t get to it, please ask the community administrator for help.</p>  </div>"
+      },
+      "componentName" : "forceCommunity:htmlBlock",
+      "id" : "d312fad1-0b1c-44b2-8eaf-715bf55146c4",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "652a0b2b-6971-4bba-a30b-5953a6f37fc4",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1c90e984-3388-4c58-97d2-deb2b73425b9",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Error"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "a9507469-0b5e-4baa-9322-dac6b9fde8b0",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b3e53c92-e3ff-44d5-8a3b-f2391a752d29",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "error"
+}

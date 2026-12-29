@@ -1,0 +1,65 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "803a53a8-ecd6-4e82-b8ac-c606dc38749c",
+  "label" : "Cuenta Cliente Detail",
+  "regions" : [ {
+    "id" : "f2e0759c-ca39-4179-9be6-eccaf762a84a",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "04ef6f97-5d2c-4c57-9fca-3b81cda9426c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "detailsTabLabel" : "Details",
+        "discussionsTabLabel" : "Feed",
+        "recordId" : "{!recordId}",
+        "relatedTabLabel" : "Related",
+        "tab1Type" : "details",
+        "tab2Type" : "related",
+        "tab3Type" : "chatter",
+        "tab4Type" : "none",
+        "timelineTabLabel" : "Activity"
+      },
+      "componentName" : "forceCommunity:recordHomeTabs",
+      "id" : "e380de7c-22c1-4a38-b163-8fad4cb7acc2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9e5c1f3b-fd44-42d3-a050-99ee6f92bc7b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "22e07fea-de82-44ee-b99d-9c0d6998c286",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "d1fe3ef1-cdf1-4025-bb10-099e35a26340",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "caf0d32c-39ea-479e-94fe-0e57a2c538b4",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-a0e"
+}

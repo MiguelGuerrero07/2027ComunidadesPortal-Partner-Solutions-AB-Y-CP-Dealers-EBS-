@@ -1,0 +1,429 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "b9d15e1a-f711-4b91-a149-b4d3011e135f",
+  "label" : "DetallesCuentasFinancieras (1)",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "3b95bb02-464c-475d-8b55-af3f805d6de4",
+          "columns" : [ {
+            "UUID" : "d0be671e-5328-4ffb-b27b-c455f33acbfd",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 32
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "3b95bb02-464c-475d-8b55-af3f805d6de4",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordHeadline",
+          "id" : "b43bb861-7124-4132-bf5a-283645ed8ff5",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "d0be671e-5328-4ffb-b27b-c455f33acbfd",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "84bf4e27-5bc5-4395-beeb-bd53b3ce25d5",
+          "columns" : [ {
+            "UUID" : "cbad873b-0d7a-4bf7-8d97-79697d3a5f32",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "3",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "16596b93-50ae-4c8c-b28b-790faec4cb61",
+            "columnKey" : "8f55c",
+            "columnName" : "Column 2",
+            "columnWidth" : "6",
+            "seedComponents" : [ ]
+          }, {
+            "UUID" : "5248403d-2a98-4bee-a390-f62128b6299a",
+            "columnKey" : "b937f",
+            "columnName" : "Column 3",
+            "columnWidth" : "3",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "84bf4e27-5bc5-4395-beeb-bd53b3ce25d5",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_detallesFacturacion_lwc",
+          "id" : "de5672ad-8bc6-4384-96f5-dafd073ee74d",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_accionistasLstView_lwc",
+          "id" : "d7a216f9-5898-49e6-9bed-3b68be3922b9",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "relatedListApiName" : "Contactos__r",
+            "relatedListComponentOverride" : "ADVGRID",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:responsiveRelatedListSingle",
+          "id" : "197b37da-c6f8-41d5-9581-d072feed58eb",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "cbad873b-0d7a-4bf7-8d97-79697d3a5f32",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "tabsetConfig" : {
+              "UUID" : "031a5153-984f-45d5-bf41-08371847e6ea",
+              "activeTab" : "",
+              "tabs" : [ {
+                "UUID" : "2b412b41-ad93-4982-a43a-4032dc8745cd",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "1",
+                "tabName" : "Historial"
+              }, {
+                "UUID" : "c46ec6ff-6321-44ef-9a5e-8b7477a1c39a",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "2",
+                "tabName" : "Oportunidades"
+              }, {
+                "UUID" : "3325c80d-3ed4-4f85-82ab-fa42402ae656",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "b8d71",
+                "tabName" : "Pedidos"
+              }, {
+                "UUID" : "4d0bce86-fa27-4ea9-8898-ef4cb5f6caeb",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "ca409",
+                "tabName" : "Detalles"
+              }, {
+                "UUID" : "1c135249-a7c3-4782-a541-3835f60f74dd",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "09b7d",
+                "tabName" : "Actividades"
+              } ],
+              "useOverflowMenu" : false
+            }
+          },
+          "componentName" : "forceCommunity:tabset",
+          "id" : "031a5153-984f-45d5-bf41-08371847e6ea",
+          "regions" : [ {
+            "components" : [ {
+              "componentAttributes" : {
+                "defaultNumberofRecordsToDisplay" : 4,
+                "defaultRecordType" : "",
+                "displayType" : "Tile 1",
+                "filter" : "StageName = 'Baja por Oportunidad Perdida'",
+                "hideOnNoRecord" : false,
+                "iconName" : "standard:opportunity",
+                "layoutType" : "1 Column",
+                "maxNumberofRecordsToDisplay" : 50,
+                "newRecord" : "",
+                "objectAPIName" : "Opportunity",
+                "parentField" : "OportunidadCuentaCliente__c",
+                "parentObjectIdField" : "Id",
+                "relatedListName" : "OportunidadesEBS",
+                "showHeader" : true,
+                "showMenuAction" : true,
+                "showRefreshButton" : true,
+                "sort" : "CreatedDate DESC",
+                "title" : "Oportunidades Cuenta Financiera Cerradas"
+              },
+              "componentName" : "CMTD:EnhancedRelatedList",
+              "id" : "21b16010-f114-4583-ac2d-95284de76ec0",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "recordId" : "{!recordId}"
+              },
+              "componentName" : "c:ccp_listaOrdenes_lwc",
+              "id" : "4e9bafd8-ff71-4b1c-a508-a196d697c399",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "2b412b41-ad93-4982-a43a-4032dc8745cd",
+            "regionLabel" : "Historial",
+            "regionName" : "1",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "richTextValue" : "<p style=\"text-align: center;\"><strong style=\"background-color: transparent; color: rgb(240, 0, 0); font-size: 14px;\">EQUIPO DEMO PRÓXIMO A VENCER</strong><span style=\"background-color: transparent; color: rgb(240, 0, 0);\">﻿</span></p>"
+              },
+              "componentName" : "forceCommunity:richTextInline",
+              "id" : "5ffbfd01-566e-4360-a623-bbe63ed2f909",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "richTextValue" : "<p style=\"text-align: center;\"><span style=\"background-color: transparent; color: rgb(0, 0, 0);\"> </span><strong style=\"background-color: transparent; color: rgb(240, 0, 0); font-size: 14px;\">EQUIPO DEMO VENCIDO, REALIZA LA DEVOLUCIÓN PARA EVITAR CARGOS</strong></p>"
+              },
+              "componentName" : "forceCommunity:richTextInline",
+              "id" : "ee310f99-1042-4ca5-83c1-a9759f702d91",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "relatedListApiName" : "Oportunidades__r",
+                "relatedListComponentOverride" : "GRID",
+                "width" : "MEDIUM"
+              },
+              "componentName" : "forceCommunity:responsiveRelatedListSingle",
+              "id" : "ee7ab234-72fa-43c3-b4ed-4562197a8566",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "relatedListApiName" : "Oportunidades__r",
+                "relatedListComponentOverride" : "ADVGRID",
+                "width" : "MEDIUM"
+              },
+              "componentName" : "forceCommunity:responsiveRelatedListSingle",
+              "id" : "9d850800-838e-4a13-9f4b-c190c617ef9e",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "c46ec6ff-6321-44ef-9a5e-8b7477a1c39a",
+            "regionLabel" : "Oportunidades",
+            "regionName" : "2",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "richTextValue" : "<p style=\"text-align: center;\"><strong style=\"background-color: transparent; color: rgb(240, 0, 0); font-size: 14px;\">EL CLIENTE TIENE LÍNEAS CERCANAS AL PERÍODO DE RENOVACIÓN</strong></p>"
+              },
+              "componentName" : "forceCommunity:richTextInline",
+              "id" : "6f84d483-8ec2-4c93-9342-bddba7da2dc5",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "defaultNumberofRecordsToDisplay" : 4,
+                "defaultRecordType" : "",
+                "displayType" : "List",
+                "filter" : "Status <> 'Cerrado'",
+                "hideOnNoRecord" : false,
+                "iconName" : "standard:orders",
+                "layoutType" : "1 Column",
+                "maxNumberofRecordsToDisplay" : 50,
+                "newRecord" : "Standard",
+                "objectAPIName" : "Order",
+                "parentField" : "CCP_CuentaFinancieraOrder__c",
+                "parentObjectIdField" : "Id",
+                "relatedListName" : "PedidosEBS",
+                "showHeader" : true,
+                "showMenuAction" : true,
+                "showRefreshButton" : true,
+                "sort" : "CreatedDate DESC",
+                "title" : "Pedidos Cuenta Financiera"
+              },
+              "componentName" : "CMTD:EnhancedRelatedList",
+              "id" : "0a0eba75-9d69-4214-8820-8294b71af1f8",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "3325c80d-3ed4-4f85-82ab-fa42402ae656",
+            "regionLabel" : "Pedidos",
+            "regionName" : "b8d71",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "richTextValue" : "<p style=\"text-align: center;\"><span style=\"font-size: 14px; color: rgb(36, 36, 36);\">No es posible modificar estos datos, si requieres actualizarlos contacta a Soporte Administrativo Empresarial</span></p>"
+              },
+              "componentName" : "forceCommunity:richTextInline",
+              "id" : "1ba01b9a-65af-4d2f-85da-019c188fbfb3",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "objectApiName" : "Cuenta_Cliente__c",
+                "recordId" : "{!recordId}"
+              },
+              "componentName" : "c:ccp_LayoutRecordReadOnly_lwc",
+              "id" : "6b3fd52d-4ae9-4d81-a8a5-2603ee06e6b2",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "relatedListApiName" : "Direcciones_de_Entrega__r",
+                "relatedListComponentOverride" : "GRID",
+                "width" : "MEDIUM"
+              },
+              "componentName" : "forceCommunity:responsiveRelatedListSingle",
+              "id" : "c227fbf4-56c0-4bc2-9014-782f94c3295d",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "4d0bce86-fa27-4ea9-8898-ef4cb5f6caeb",
+            "regionLabel" : "Detalles",
+            "regionName" : "ca409",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "recordId" : "{!recordId}",
+                "showLegacyActivityComposer" : true
+              },
+              "componentName" : "forceCommunity:activityPanel",
+              "id" : "f5b3310f-22ca-4215-bf6e-04de8f8551f8",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "1c135249-a7c3-4782-a541-3835f60f74dd",
+            "regionLabel" : "Actividades",
+            "regionName" : "09b7d",
+            "renditionMap" : { },
+            "type" : "region"
+          } ],
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "16596b93-50ae-4c8c-b28b-790faec4cb61",
+        "regionLabel" : "Column 2",
+        "regionName" : "8f55c",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_resumenLineas_lwc",
+          "id" : "e7f3c3af-ec81-4949-a1cb-44f7a006ae7a",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_K2VCustomer360View2HiddenEBS_lwc",
+          "id" : "88ebb2b3-11c9-4bbb-8246-a8183272e0e3",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_K2VCustomer360View3HiddenEBS",
+          "id" : "f57081b2-c7a9-46a0-8994-c3f2736ce07d",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "cacheAge" : 1440,
+            "filterName" : "FK_CUSTENT_ID",
+            "reportId" : "OportunidadesPorCuentaFinanciera",
+            "showRefreshButton" : true,
+            "showTitle" : false
+          },
+          "componentName" : "forceCommunity:reportChart",
+          "id" : "0d6fd367-c263-4598-a22b-5159bb912d08",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "cacheAge" : 1440,
+            "filterName" : "FK_CUSTENT_ID",
+            "reportId" : "CCP_OportunidadesMontoCuentaFinanciera",
+            "showRefreshButton" : true,
+            "showTitle" : false
+          },
+          "componentName" : "forceCommunity:reportChart",
+          "id" : "9c78394f-fb0d-4b58-ba68-315f5e045aec",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "5248403d-2a98-4bee-a390-f62128b6299a",
+        "regionLabel" : "Column 3",
+        "regionName" : "b937f",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "505a7946-02e6-4163-9aae-ed9363066439",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "242e4d8c-cb1c-4064-aec0-ed0b0c2435c1",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7b7ec608-8e1c-4da1-be54-55426e2269f0",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-a0e"
+}

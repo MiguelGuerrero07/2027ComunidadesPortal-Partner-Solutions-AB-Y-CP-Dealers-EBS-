@@ -1,0 +1,23 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a54b5a13-15c9-44f7-9fb1-822ef74ccccc",
+  "label" : "Stream Related List",
+  "regions" : [ {
+    "id" : "18afc2c4-2bd2-4112-9480-844fe1a4a077",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "fbb2b3e6-42eb-4dee-8950-58b2a4ba80aa",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "a851d11b-36bd-4ed8-82f4-6003cc21d72f",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-0Fq"
+}

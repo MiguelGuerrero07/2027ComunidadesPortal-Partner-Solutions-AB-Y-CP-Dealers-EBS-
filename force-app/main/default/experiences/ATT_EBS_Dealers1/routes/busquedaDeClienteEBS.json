@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "2a6f7d1c-2360-44d3-9a81-ef857c510cf0",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "CCP_BusquedaDeClienteEBS__c",
+  "id" : "042145a9-09d2-44b8-afe6-88e588969869",
+  "label" : "Busqueda de cliente EBS",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-busqueda-de-cliente-ebs",
+  "type" : "route",
+  "urlPrefix" : "busqueda-de-cliente-ebs"
+}

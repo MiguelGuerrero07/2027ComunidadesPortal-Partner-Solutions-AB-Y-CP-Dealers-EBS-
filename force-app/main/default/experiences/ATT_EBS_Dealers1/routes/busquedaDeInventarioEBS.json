@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "f09bef05-1f8b-4af3-9029-51f1a71d58f6",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "CCP_BusquedaDeInventarioEBS__c",
+  "id" : "21c0c8ac-3ab1-4703-8940-959fb0ba9039",
+  "label" : "Busqueda de inventario EBS",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-busqueda-de-inventario-ebs",
+  "type" : "route",
+  "urlPrefix" : "busqueda-de-inventario-ebs"
+}

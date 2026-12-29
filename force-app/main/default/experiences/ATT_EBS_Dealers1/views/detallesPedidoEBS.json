@@ -1,0 +1,252 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "7e40f153-641c-49c1-9ebd-2497eab8b990",
+  "label" : "DetallesPedidoEBS",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "94a3aec4-cd21-444d-b026-7abab3a4d4a3",
+          "columns" : [ {
+            "UUID" : "9e8d7a41-3b65-4c9c-996d-dff19a878fa1",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "94a3aec4-cd21-444d-b026-7abab3a4d4a3",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:groupHeadline",
+          "id" : "730f44de-93a1-4289-97e2-3c1f25cd0aa4",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "9e8d7a41-3b65-4c9c-996d-dff19a878fa1",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "dca402ff-9e8c-47d4-aaa4-74d21169d29c",
+          "columns" : [ {
+            "UUID" : "f7aae96d-f288-4cfc-9749-97be6622b537",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "dca402ff-9e8c-47d4-aaa4-74d21169d29c",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "alineacion" : "center",
+            "campo" : "CCP_Portabilidad__c",
+            "recordId" : "{!recordId}",
+            "title" : "Recuerda generar tu proceso de portabilidad"
+          },
+          "componentName" : "c:cpp_textoComunidadLwc",
+          "id" : "aa12b0a1-c8f8-486e-9043-a3500c7e8063",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "tabsetConfig" : {
+              "UUID" : "f87fc432-323d-4ffb-b76e-fbf6edea411b",
+              "activeTab" : "",
+              "tabs" : [ {
+                "UUID" : "6bc86fb5-7157-4449-be15-bb24d8a303ce",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "1",
+                "tabName" : "Oferta negocio"
+              }, {
+                "UUID" : "02eb266e-b314-4e20-925f-3a2be5b0382c",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "2",
+                "tabName" : "Flujo de ventas"
+              }, {
+                "UUID" : "c7f0b296-e165-4f58-8514-b8f3257c890b",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "3",
+                "tabName" : "Detalles"
+              }, {
+                "UUID" : "33357b59-847c-474b-abda-6159def382c7",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "12d3c",
+                "tabName" : "Relacionado"
+              }, {
+                "UUID" : "1c01ba01-912e-4510-9285-9c93b21039b2",
+                "allowGuestUser" : false,
+                "locked" : false,
+                "seedComponents" : [ ],
+                "tabKey" : "417c0",
+                "tabName" : "Actualizar el historial"
+              } ],
+              "useOverflowMenu" : false
+            }
+          },
+          "componentName" : "forceCommunity:tabset",
+          "id" : "f87fc432-323d-4ffb-b76e-fbf6edea411b",
+          "regions" : [ {
+            "components" : [ {
+              "componentAttributes" : {
+                "isCommunity" : true,
+                "recordId" : "{!recordId}"
+              },
+              "componentName" : "c:ccp_flujodeventasEBSDocuments_lwc",
+              "id" : "b70c006d-2656-4d84-a55d-b2271d7042fd",
+              "renditionMap" : { },
+              "type" : "component"
+            }, {
+              "componentAttributes" : {
+                "isCommunity" : true,
+                "recordId" : "{!recordId}"
+              },
+              "componentName" : "c:ccp_flujodeventasEBSBots_lwc",
+              "id" : "c01e7bc4-21ac-4ca5-a34f-791b421099a1",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "6bc86fb5-7157-4449-be15-bb24d8a303ce",
+            "regionLabel" : "Oferta negocio",
+            "regionName" : "1",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "isCommunity" : true,
+                "recordId" : "{!recordId}"
+              },
+              "componentName" : "c:ccp_flujodeventasEBSMainContainer_lwc",
+              "id" : "a8be5c98-7844-43fa-8058-c9f5ba74dcd7",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "02eb266e-b314-4e20-925f-3a2be5b0382c",
+            "regionLabel" : "Flujo de ventas",
+            "regionName" : "2",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "objectApiName" : "Order",
+                "recordId" : "{!recordId}"
+              },
+              "componentName" : "c:ccp_LayoutRecordReadOnly_lwc",
+              "id" : "9e2512b2-95ab-48c4-9240-effa7b122669",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "c7f0b296-e165-4f58-8514-b8f3257c890b",
+            "regionLabel" : "Detalles",
+            "regionName" : "3",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "relatedListApiName" : "OrderItems",
+                "relatedListComponentOverride" : "GRID",
+                "width" : "MEDIUM"
+              },
+              "componentName" : "forceCommunity:responsiveRelatedListSingle",
+              "id" : "ffc923c8-33ce-4159-b1a0-79a5b3b51454",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "33357b59-847c-474b-abda-6159def382c7",
+            "regionLabel" : "Relacionado",
+            "regionName" : "12d3c",
+            "renditionMap" : { },
+            "type" : "region"
+          }, {
+            "components" : [ {
+              "componentAttributes" : {
+                "recordId" : "{!recordId}",
+                "showLegacyActivityComposer" : false
+              },
+              "componentName" : "forceCommunity:activityPanel",
+              "id" : "c205f842-80e4-459c-b11f-9ea3b7211264",
+              "renditionMap" : { },
+              "type" : "component"
+            } ],
+            "id" : "1c01ba01-912e-4510-9285-9c93b21039b2",
+            "regionLabel" : "Actualizar el historial",
+            "regionName" : "417c0",
+            "renditionMap" : { },
+            "type" : "region"
+          } ],
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "f7aae96d-f288-4cfc-9749-97be6622b537",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2135d71c-e8fe-4ce5-a400-ed8d21668c05",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "42329661-fca1-4ef1-98ef-4fef926b39fc",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f72b5e8b-1d6c-4dc4-8582-edd973c3c58d",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-801"
+}

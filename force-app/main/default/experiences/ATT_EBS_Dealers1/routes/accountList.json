@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "9b3de339-3621-4b4a-a4d1-79b8a36a9083",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "Account_List__c",
+  "id" : "fdfe3c84-69ab-4267-ba6c-4c61d19c4303",
+  "label" : "Account List",
+  "routeType" : "list-001",
+  "type" : "route",
+  "urlPrefix" : "account"
+}

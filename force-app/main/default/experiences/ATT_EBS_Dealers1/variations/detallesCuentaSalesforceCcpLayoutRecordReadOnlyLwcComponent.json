@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "57ef848c-694f-415d-bd70-6e799f4d0913",
+    "propertyOverrides" : {
+      "isVisible" : true
+    },
+    "targetId" : "ff6920de-2058-4a53-a02b-dc4e39f030a1",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "DetallesCuentaSalesforce_ccp_LayoutRecordReadOnly_lwc_Component",
+  "id" : "56df94c0-215c-49af-9cb1-4654e11c989e",
+  "type" : "experienceVariation"
+}

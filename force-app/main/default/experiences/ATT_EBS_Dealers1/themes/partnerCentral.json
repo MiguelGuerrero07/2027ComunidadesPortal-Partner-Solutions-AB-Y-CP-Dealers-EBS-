@@ -1,0 +1,157 @@
+{
+  "activeBrandingSetId" : "4cb5eb47-3cf0-4451-a1d1-fc5793565e65",
+  "customCSS" : "",
+  "developerName" : "prm",
+  "id" : "1b04df73-b7ac-45b0-8ae5-68a04dab86c8",
+  "label" : "Partner Central",
+  "layouts" : {
+    "Inner" : "4578070b-0e8c-48e2-86f8-913c01d434c3",
+    "Login" : "f625fdce-5a0c-411e-82da-249bbb362e85",
+    "ServiceNotAvailable" : "dfcec612-bf36-4ddd-b559-f2122031d192"
+  },
+  "type" : "theme",
+  "views" : [ {
+    "componentAttributes" : { },
+    "componentName" : "salesforceIdentity:loginBody2",
+    "id" : "f625fdce-5a0c-411e-82da-249bbb362e85",
+    "label" : "Login",
+    "regions" : [ {
+      "id" : "ea6937e7-a7ef-4a05-9799-5dc4b77c55b6",
+      "regionName" : "header",
+      "type" : "region"
+    }, {
+      "id" : "1ae2e1d7-318a-4e60-899c-0829da03d8a8",
+      "regionName" : "content",
+      "type" : "region"
+    }, {
+      "id" : "2609a3b6-5c23-4984-9414-435ee169289f",
+      "regionName" : "footer",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  }, {
+    "componentAttributes" : {
+      "IsDefaultHeaderHidden" : false,
+      "IsDefaultHeaderPositionFixed" : true,
+      "IsDefaultNotificationsHidden" : false,
+      "IsSearchBarHidden" : false,
+      "fixedPageWidth" : 1440,
+      "isPageWidthFixed" : true
+    },
+    "componentName" : "siteforce:prmBody",
+    "id" : "4578070b-0e8c-48e2-86f8-913c01d434c3",
+    "label" : "Default",
+    "regions" : [ {
+      "id" : "d5f32346-b835-4a12-ac1b-ddf6994bed65",
+      "regionName" : "customHeader",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "maxAutoCompleteResults" : 10,
+          "searchLabel" : "Buscar...",
+          "searchObjects" : [ {
+            "isPublic" : false,
+            "name" : "Lead"
+          }, {
+            "isPublic" : true,
+            "name" : "Account"
+          }, {
+            "isPublic" : false,
+            "name" : "Cuenta_Cliente__c"
+          } ]
+        },
+        "componentName" : "forceCommunity:globalSearchInput",
+        "id" : "949b622e-8c99-4921-baed-ea9e2f37ab42",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "62784c1e-bc06-4fbb-b9ca-11f6428cb51a",
+      "regionName" : "search",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "accountManagementLabel" : "Account Management",
+          "communityBuilderLabel" : "",
+          "communitySetupLabel" : "",
+          "contactSupportLabel" : "Contact Support",
+          "filterName" : "",
+          "homeLabel" : "Inicio",
+          "includeContactSupport" : false,
+          "includeMessages" : false,
+          "loginLabel" : "Iniciar Sesión",
+          "logoutLabel" : "Cerrar Sesión",
+          "myAccountLabel" : "",
+          "showAccountManagement" : false,
+          "showUserSettings" : false,
+          "userSettingsLabel" : "My Settings",
+          "viewProfileLabel" : "Mi Perfil"
+        },
+        "componentName" : "selfService:userProfileMenu",
+        "id" : "4afccbfb-4136-4e8e-8c72-7236159ba39d",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "617e04c9-2854-471d-8cc4-68d19186541a",
+      "regionName" : "profileMenu",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "NavigationMenuEditorRefresh" : "Mi_men_EBS",
+          "hideAppLauncher" : true,
+          "hideHomeText" : true
+        },
+        "componentName" : "forceCommunity:globalNavigation",
+        "id" : "add61862-a574-4a02-be29-336eca1fce5b",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "a99d9f34-48a0-4101-a146-e1e1f963ea53",
+      "regionName" : "navBar",
+      "type" : "region"
+    }, {
+      "id" : "4404fb29-4e0a-4d7c-b152-fc0afa050b56",
+      "regionName" : "customRegion",
+      "type" : "region"
+    }, {
+      "components" : [ {
+        "componentAttributes" : {
+          "richTextValue" : "<center>\n<div class=\"slds-size_1-of-1 bottom-footer\"> \n        <div class=\"lds-box_x-small\">\n            <p>Copyright © 2022 - <strong>AT&T</strong> </p>\n                         </div> \n    </div>\n</div>\n</center>"
+        },
+        "componentName" : "forceCommunity:htmlBlock",
+        "id" : "5a251f42-1f78-4e67-b126-614b81262011",
+        "renditionMap" : { },
+        "type" : "component"
+      } ],
+      "id" : "940d90ff-9b1d-45db-b8d4-4bef23ac0aac",
+      "regionName" : "footer",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  }, {
+    "componentAttributes" : {
+      "fixedPageWidth" : 1170,
+      "headerBgColor" : "rgba(0, 0, 0, 0)",
+      "isHeaderPinned" : false,
+      "isHeroUnderHeader" : false,
+      "isPageWidthFixed" : true,
+      "showHeader" : true,
+      "showHero" : true
+    },
+    "componentName" : "siteforce:themeLayoutStarter",
+    "id" : "dfcec612-bf36-4ddd-b559-f2122031d192",
+    "label" : "ServiceNotAvailable",
+    "regions" : [ {
+      "id" : "5e0643a3-8140-49d0-b1fd-9af12c90a030",
+      "regionName" : "themeHeader",
+      "type" : "region"
+    }, {
+      "id" : "2c9bf7a3-1a4d-489a-887f-d8be2e17c0b8",
+      "regionName" : "themeFooter",
+      "type" : "region"
+    } ],
+    "type" : "view"
+  } ]
+}

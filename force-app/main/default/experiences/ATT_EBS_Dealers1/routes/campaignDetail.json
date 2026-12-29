@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "c676b80a-f422-460e-8e08-ac406123d91f",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "Campaign_Detail",
+  "id" : "7d1d7998-636c-47c7-bb8f-e6b8bea9649f",
+  "label" : "Campaign Detail",
+  "routeType" : "detail-701",
+  "type" : "route",
+  "urlPrefix" : "campaign"
+}

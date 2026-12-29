@@ -1,0 +1,68 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "2a6f7d1c-2360-44d3-9a81-ef857c510cf0",
+  "label" : "Busqueda de cliente EBS",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "2eafd467-c536-43fe-a01e-16b473184e49",
+          "columns" : [ {
+            "UUID" : "3393c337-2712-419a-af8f-7de10aee1bf2",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "2eafd467-c536-43fe-a01e-16b473184e49",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_BusquedaClienteEBS_lwc",
+          "id" : "edd10f14-86de-4284-a00e-cdce0246d102",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "3393c337-2712-419a-af8f-7de10aee1bf2",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "07e60140-713b-4d88-9eb5-53ec56ea976c",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Busqueda de cliente EBS"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2e4ea3f4-f215-4a89-850a-d41d83a87644",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ee4225be-8299-4508-adc7-e2fdf741b20b",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-busqueda-de-cliente-ebs"
+}

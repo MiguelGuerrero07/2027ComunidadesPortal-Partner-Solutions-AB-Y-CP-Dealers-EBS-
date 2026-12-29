@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "8c2e6ce0-5a1c-49ec-b805-b4fa6378412b",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "Campaign_Related_List",
+  "id" : "e0c73362-f455-4606-95dc-4fc64b9a632d",
+  "label" : "Campaign Related List",
+  "routeType" : "relatedlist-701",
+  "type" : "route",
+  "urlPrefix" : "campaign"
+}

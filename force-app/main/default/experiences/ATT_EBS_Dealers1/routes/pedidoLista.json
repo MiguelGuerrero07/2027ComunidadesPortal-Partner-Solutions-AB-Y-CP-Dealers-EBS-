@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "21e20dea-a285-4d40-b946-b11cc5e50787",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "Pedido_Lista__c",
+  "id" : "7853af9a-ee78-463b-bfd0-28261fd59df6",
+  "label" : "Pedido Lista",
+  "routeType" : "list-801",
+  "type" : "route",
+  "urlPrefix" : "order"
+}

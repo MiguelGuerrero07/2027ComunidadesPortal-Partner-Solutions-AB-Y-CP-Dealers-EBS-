@@ -1,0 +1,11 @@
+{
+  "cmsSettings" : { },
+  "currentThemeId" : "6f93fa53-8f18-4fa8-9320-51549e6cf00c",
+  "headMarkup" : "<link rel=\"shortcut icon\" href=\"https://mxatt--parcialcop--c.visualforce.com/resource/faviconatt.ico?v=2\"/>",
+  "id" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "isLockerServiceEnabled" : true,
+  "isRelaxedCSPLevel" : true,
+  "label" : "main",
+  "templateName" : "PRM Community Template",
+  "type" : "appPage"
+}

@@ -1,0 +1,65 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "9e9933d3-9e8a-4b66-b45f-9f7cac478427",
+  "label" : "Opportunity Detail",
+  "regions" : [ {
+    "id" : "5a7ebde2-9cfb-44fc-92ca-f9aba45d1c91",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "d8e81f7c-58a3-4228-b1f8-6bfdf5e33e5d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "detailsTabLabel" : "Details",
+        "discussionsTabLabel" : "Feed",
+        "recordId" : "{!recordId}",
+        "relatedTabLabel" : "Related",
+        "tab1Type" : "details",
+        "tab2Type" : "related",
+        "tab3Type" : "chatter",
+        "tab4Type" : "none",
+        "timelineTabLabel" : "Activity"
+      },
+      "componentName" : "forceCommunity:recordHomeTabs",
+      "id" : "cd1f2b4a-d557-40e7-abd8-61874c6afa16",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "aee4ecac-f86d-4f97-a5db-00675ebc8ba1",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "d04068e1-a12f-4f48-9430-ee4238276bef",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "abd1a081-738b-46bd-9c2c-629a7fedbe8c",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c8369411-a87c-4cac-a895-9e1dfc4cc2f6",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-006"
+}

@@ -1,0 +1,77 @@
+{
+  "forgotPasswordRouteId" : "148b529b-e21b-411e-8923-c16096f041d5",
+  "isAvailableToGuests" : false,
+  "isFilteredComponentsView" : true,
+  "isProgressiveRenderingEnabled" : false,
+  "loginAppPageId" : "93130f22-12b6-4d55-99f6-f3d59ad1b036",
+  "mainAppPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "preferredDomain" : "none",
+  "selfRegistrationRouteId" : "06970e1d-405a-4ef6-a225-131888c18a3b",
+  "trustedSitesForIFrame" : [ {
+    "id" : "3ebac28d-7fef-4f9c-9232-33d4429b4e37",
+    "trustedDomainsForInlineFrames" : [ ],
+    "type" : "trustedSitesForIFrame"
+  } ],
+  "trustedSitesForScript" : [ {
+    "id" : "baa53fe8-75be-4136-9e1d-6bdd69491a76",
+    "isActive" : true,
+    "trustedSiteName" : "ICONO ROJO",
+    "trustedSiteUrl" : "https://mxatt--parcialcop--c.visualforce.com/resource/1520136510000/IconoRojo",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "244d0b77-6230-4c28-8abb-9da47b3c1d97",
+    "isActive" : true,
+    "trustedSiteName" : "Favicon",
+    "trustedSiteUrl" : "http://mxatt--parcialcop.lightning.force.com/CCP_FaviconComunidad.ico",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "e777b56b-12b5-4708-87fa-f039f2aee57a",
+    "isActive" : true,
+    "trustedSiteName" : "Recurso",
+    "trustedSiteUrl" : "https://mxatt--c.visualforce.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "2ef5a28e-caf4-4e92-bd65-3fa153f5914e",
+    "isActive" : true,
+    "trustedSiteName" : "Prod",
+    "trustedSiteUrl" : "https://mxatt--c.na35.visual.force.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "26774cdc-c2a4-48b6-9710-86db9f3ff186",
+    "isActive" : true,
+    "trustedSiteName" : "Prod http",
+    "trustedSiteUrl" : "http://mxatt--c.na35.visual.force.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "85fcf0d1-db94-4fc0-b6ec-340ee32a49ce",
+    "isActive" : true,
+    "trustedSiteName" : "Recurso http",
+    "trustedSiteUrl" : "http://mxatt--c.visualforce.com",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "48078bf7-8fb9-47c3-a9e0-83dc2365102c",
+    "isActive" : true,
+    "trustedSiteName" : "Favicon https",
+    "trustedSiteUrl" : "https://mxatt--parcialcop.lightning.force.com/CCP_FaviconComunidad.ico",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "cab48c5f-edb0-4c00-92b9-0e6887136cb6",
+    "isActive" : true,
+    "trustedSiteName" : "ICONO ROJO HTTP",
+    "trustedSiteUrl" : "http://mxatt--c.na35.visual.force.com/resource/1499971837000/IconoRojo",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "cb757f3d-8303-4677-8803-6a979488fb34",
+    "isActive" : true,
+    "trustedSiteName" : "ICONO VERDE",
+    "trustedSiteUrl" : "https://mxatt--parcialcop--c.visualforce.com/resource/1520136510000/IconoVerde",
+    "type" : "trustedSitesForScripts"
+  }, {
+    "id" : "08f5bdcc-b6d1-488b-9f2e-86965a5ffa18",
+    "isActive" : true,
+    "trustedSiteName" : "ICONO VERDE HTTP",
+    "trustedSiteUrl" : "http://mxatt--c.na35.visual.force.com/resource/1512873675000/IconoVerde",
+    "type" : "trustedSitesForScripts"
+  } ],
+  "type" : "site"
+}

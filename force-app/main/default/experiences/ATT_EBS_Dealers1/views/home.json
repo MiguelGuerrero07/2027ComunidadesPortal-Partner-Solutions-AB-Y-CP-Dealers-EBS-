@@ -1,0 +1,62 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:sldsTwoCol84Layout",
+  "dataProviders" : [ ],
+  "id" : "00b518d3-cf3b-4795-9955-2738f62f21b7",
+  "label" : "Home",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"text-align: center;\"><strong style=\"color: rgb(30, 36, 67); font-size: 28px;\">¡Bienvenido a tu Comunidad AT&amp;T EBS Dealers!</strong></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "aa80983b-f305-44ab-b531-d1d73bb6b4d6",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b7a5127f-b48e-43db-bcf0-7a889b1f9aed",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p><img class=\"sfdcCbImage\" src=\"{!contentAsset.esim.1}\" alt=\"\"></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "9c06cb54-76fd-4710-ac5f-058bd63aff2a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "80b113de-7057-42cd-8d55-13e4197a0f89",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "6f58fae7-47c8-46c1-9516-bfb1771989a2",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "b3c8bf16-386e-422b-a5a4-5d0a34e0f17a",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Home"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "e0557e46-3fd6-42f5-a641-7164b8bb80d5",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "eeafd61e-500a-40e5-b1a9-81790590a2f9",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Home",
+  "type" : "view",
+  "viewType" : "home"
+}

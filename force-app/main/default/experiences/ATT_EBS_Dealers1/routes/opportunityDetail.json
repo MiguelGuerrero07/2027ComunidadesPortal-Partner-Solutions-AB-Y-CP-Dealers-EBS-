@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "a226101b-c449-4f25-8cb7-481318838786",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "Opportunity_Detail__c",
+  "id" : "4a3e0cc6-aa41-4381-855b-be45e6c1f92c",
+  "label" : "Opportunity Detail",
+  "routeType" : "detail-006",
+  "type" : "route",
+  "urlPrefix" : "opportunity"
+}

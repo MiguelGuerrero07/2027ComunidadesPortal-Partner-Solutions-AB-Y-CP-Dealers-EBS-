@@ -1,0 +1,68 @@
+{
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "f09bef05-1f8b-4af3-9029-51f1a71d58f6",
+  "label" : "Busqueda de inventario EBS",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "987f3f60-fd8d-43aa-a80b-c7bc0ecc1e35",
+          "columns" : [ {
+            "UUID" : "496b41a1-d438-47c2-bfab-27d9f32b9126",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "987f3f60-fd8d-43aa-a80b-c7bc0ecc1e35",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_ConsultaInventario_lwc",
+          "id" : "b0211756-f0e6-481a-ba38-cbd880a3aad1",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "496b41a1-d438-47c2-bfab-27d9f32b9126",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0cb442ab-dfe8-4783-8e73-9a301bacf87c",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Busqueda de inventario EBS"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "10eccc29-25ce-48dd-af40-fa1d91f709c3",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0db768cf-a79f-441c-b713-890702fb2e0f",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-busqueda-de-inventario-ebs"
+}

@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "d845f58f-1f8b-47b4-828e-e8d8e10ab302",
+  "appPageId" : "3b9c9477-4c26-4911-94a5-7a06097a21e7",
+  "configurationTags" : [ ],
+  "devName" : "Cuenta_Cliente_Related_List__c",
+  "id" : "befe9704-8e85-46ff-89da-76b727af461a",
+  "label" : "Cuenta Cliente Related List",
+  "objectApiName" : "Cuenta_Cliente__c",
+  "routeType" : "relatedlist-a0e",
+  "type" : "route",
+  "urlPrefix" : "cuenta-cliente"
+}

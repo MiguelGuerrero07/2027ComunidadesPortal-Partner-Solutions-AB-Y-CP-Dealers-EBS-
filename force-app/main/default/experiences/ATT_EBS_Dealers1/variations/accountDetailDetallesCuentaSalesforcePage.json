@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "0b20caf8-a975-43c5-93d9-848ec0337882",
+    "propertyOverrides" : {
+      "activeViewId" : "2bf496a6-becd-4adb-be22-ce8e1f0b4b34"
+    },
+    "targetId" : "27490b23-5987-4ae4-ae3e-36f6302b6758",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Account_Detail_DetallesCuentaSalesforce_Page",
+  "id" : "a58174b0-8b4d-415d-a6a4-00779de76c4b",
+  "type" : "experienceVariation"
+}
