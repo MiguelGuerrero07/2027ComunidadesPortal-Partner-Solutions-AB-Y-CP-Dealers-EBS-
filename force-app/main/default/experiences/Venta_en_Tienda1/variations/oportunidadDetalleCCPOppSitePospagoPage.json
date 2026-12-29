@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "2714a303-1c1d-4934-a146-ded50a317308",
+    "propertyOverrides" : {
+      "activeViewId" : "db00c124-58f6-4f25-948f-f48a819a8f83"
+    },
+    "targetId" : "9e736917-d7d2-469d-a8b5-ed9a6a55e3ed",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Oportunidad_Detalle_CCP_OppSite_Pospago_Page",
+  "id" : "a1272357-91d9-4785-ab6b-28bb46c1a017",
+  "type" : "experienceVariation"
+}

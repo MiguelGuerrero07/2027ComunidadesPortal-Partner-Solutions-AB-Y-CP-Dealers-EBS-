@@ -1,0 +1,111 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "e88b6770-079a-4c8b-a06e-002f936879b2",
+  "label" : "Home",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "cambianauta1.png",
+        "textTip" : "¡Trabajando para mejorar tu experiencia en la comunidad!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "3193c965-114f-4aae-9cdc-d902d063b994",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5d9db434-a6cb-455c-bee0-8009db2c04da",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "esPospago" : true,
+        "esPrepago" : false
+      },
+      "componentName" : "c:ccp_HomeElementoPospago_lwc",
+      "id" : "a102eb83-4982-4da3-acf3-87aa0e01deb1",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "895d4379-91a3-4ebc-906d-71cb7bd0249b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "esBusqueda" : false,
+        "esPospago" : false,
+        "esPosventa" : false,
+        "esPrepago" : true
+      },
+      "componentName" : "c:ccp_HomeElementoPospago_lwc",
+      "id" : "b9cc38f5-1799-45ed-9738-1db27f0ecb42",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1b08681e-decf-4b80-8882-30c6d89a7d3d",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "align" : "Left",
+        "autoLaunchFlow" : false,
+        "buttonBackgroundColor" : "",
+        "buttonLabel" : "Mi asignación",
+        "buttonTextColor" : "",
+        "flowInputVariablesString" : "",
+        "flowModalHeader" : "Mi asignación",
+        "flowName" : "CCP_InformacionUsuarioTienda",
+        "hideButton" : false,
+        "hideFlowTransitionOverlay" : true
+      },
+      "componentName" : "c:ccp_launchFlowModal",
+      "id" : "21209f25-64a3-4b14-81d1-515a851a9cfa",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "ff80e558-13a8-44dc-90d9-4d385bd25597",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Inicio"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "b31303c6-f886-4b6d-bdf9-238b25ac3123",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e1a09977-3a88-46f5-b272-1c3a89ea68e1",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "esBusqueda" : false,
+        "esPosventa" : true
+      },
+      "componentName" : "c:ccp_HomeElementoPospago_lwc",
+      "id" : "ba3bcab8-0ed6-4be8-ab02-7f4ae32ea7bd",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "eb5e3681-7c04-461e-8684-9af215692def",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Home",
+  "type" : "view",
+  "viewType" : "home"
+}

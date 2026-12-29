@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "04b5182c-097c-4d16-9d75-556eeb485224",
+    "propertyOverrides" : {
+      "activeViewId" : "6c0f4739-ab6e-4b5a-92b8-2666aebcfc9f"
+    },
+    "targetId" : "9e736917-d7d2-469d-a8b5-ed9a6a55e3ed",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Oportunidad_Detalle_CCP_DistribuidoresEmpresarial_Page",
+  "id" : "86748c53-6182-4e71-aa76-78806f594d6c",
+  "type" : "experienceVariation"
+}

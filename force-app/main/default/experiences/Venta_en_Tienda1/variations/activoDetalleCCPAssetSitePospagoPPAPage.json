@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "56ac64c4-6bfa-4a76-8faa-feb0ad944d69",
+    "propertyOverrides" : {
+      "activeViewId" : "fc1aaa2c-75e4-4cc8-99b4-c5d6b4bb12f7"
+    },
+    "targetId" : "032c2ae5-69ce-46f6-832f-a784741397b0",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Activo_Detalle_CCP_AssetSite_Pospago_PPA_Page",
+  "id" : "71aab737-d0da-4add-9455-4181a2a32d00",
+  "type" : "experienceVariation"
+}

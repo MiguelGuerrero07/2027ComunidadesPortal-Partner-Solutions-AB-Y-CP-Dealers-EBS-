@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "bd5d5480-3213-4e54-859b-ec04e3c7e652",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Pospagoventanva__c",
+  "id" : "6677d388-af24-4147-a6ad-a9799fa67cab",
+  "label" : "Pospagoventanva",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-pospagoventanva",
+  "type" : "route",
+  "urlPrefix" : "pospagoventanva"
+}

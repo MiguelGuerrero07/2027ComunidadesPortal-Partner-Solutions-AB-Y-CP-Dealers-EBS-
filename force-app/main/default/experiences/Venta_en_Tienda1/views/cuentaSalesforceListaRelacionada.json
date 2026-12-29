@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "bf9852dc-ecf0-4569-bc58-a0b6c51dce7b",
+  "label" : "Cuenta Salesforce Lista relacionada",
+  "regions" : [ {
+    "id" : "f33fa327-2a4f-4599-8cde-c3e0d23e06a8",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "dc66d094-9b6b-4cbb-b0f3-c0cf1a224be5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a16abbbe-562f-4b4f-b840-a13d4ae8c83a",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "e0becc6f-f52c-494e-a0e6-b069fd145518",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-001"
+}

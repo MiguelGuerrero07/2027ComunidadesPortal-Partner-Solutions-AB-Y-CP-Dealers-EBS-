@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "2459b2ac-f6cb-46dd-9480-f60f7f355833",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "detail_0QL__c",
+  "id" : "8995454f-428d-4648-b3ef-4129511afc84",
+  "label" : "Partida de cotización Detalle",
+  "routeType" : "detail-0QL",
+  "type" : "route",
+  "urlPrefix" : "quotelineitem"
+}

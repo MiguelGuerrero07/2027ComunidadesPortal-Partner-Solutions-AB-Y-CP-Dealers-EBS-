@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "b6bdf482-c5b3-4ebb-82ac-11dbe2e8ab5c",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Seguimiento_Contrato_List__c",
+  "id" : "6bcc185e-a933-4b1e-9ad0-2fdc7673e448",
+  "label" : "Seguimiento Contrato List",
+  "objectApiName" : "Contrato_Folio__c",
+  "routeType" : "list-a0a",
+  "type" : "route",
+  "urlPrefix" : "contrato-folio"
+}

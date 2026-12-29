@@ -1,0 +1,23 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a4c68681-0198-47c5-a78b-e3829a2268b5",
+  "label" : "Producto de oportunidad Lista",
+  "regions" : [ {
+    "id" : "1dafd750-c77f-4007-a7a4-8e7f6da40338",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "14af528d-c4d0-4017-801c-ab9893af84c3",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "a6aeacc9-312a-422f-939c-312090dfad90",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-00k"
+}

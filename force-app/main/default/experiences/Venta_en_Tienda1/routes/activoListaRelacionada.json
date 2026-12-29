@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "9bd51141-4f51-4daa-8c83-51bbf6e75040",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Activo_Lista_relacionada__c",
+  "id" : "ddbc69c3-8531-493f-8f74-7640d9682c24",
+  "label" : "Activo Lista relacionada",
+  "routeType" : "relatedlist-02i",
+  "type" : "route",
+  "urlPrefix" : "asset"
+}

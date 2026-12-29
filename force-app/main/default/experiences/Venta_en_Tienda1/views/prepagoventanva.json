@@ -1,0 +1,60 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a5a261cd-1f63-46e8-8393-63fac82475f6",
+  "label" : "Prepagoventanva",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "appy2.png",
+        "textTip" : "¡Vamos adelante con tu Nueva venta Prepago!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "299147ac-f170-48a2-bc13-0c5b9ff9df57",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f1386559-187e-4213-8f63-735075a2db10",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "flowArguments" : "[{\"label\":\"tipoCliente\",\"dataType\":\"String\",\"supportsRecordId\":false,\"value\":\"prepago\"}]",
+        "flowName" : "CCP_CreaClienteDesdeHome"
+      },
+      "componentName" : "forceCommunity:flowCommunity",
+      "id" : "8e7ab40f-a749-4e4e-8afd-807487dd776a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "564c2760-c50f-4148-8e86-fc68ebdebf15",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "a1765202-b082-4325-af42-1d47deae7a46",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Nueva venta prepago"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "5c20fe4c-8f53-4ebc-ad34-bd9210952768",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8b608777-589d-4530-af5d-55a92c8164a7",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-prepagoventanva"
+}

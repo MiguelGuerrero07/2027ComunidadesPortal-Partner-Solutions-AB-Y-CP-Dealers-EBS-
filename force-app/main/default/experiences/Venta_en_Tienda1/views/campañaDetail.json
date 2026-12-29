@@ -1,0 +1,65 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "ab08529e-9d22-422a-a9bf-527d99df7f29",
+  "label" : "Campaña Detail",
+  "regions" : [ {
+    "id" : "c5495a78-dfa9-4314-a30f-39d7bc631614",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "3ae6a818-c9d1-485c-95ce-f5c875bea345",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "detailsTabLabel" : "Details",
+        "discussionsTabLabel" : "Feed",
+        "recordId" : "{!recordId}",
+        "relatedTabLabel" : "Related",
+        "tab1Type" : "details",
+        "tab2Type" : "related",
+        "tab3Type" : "chatter",
+        "tab4Type" : "none",
+        "timelineTabLabel" : "Activity"
+      },
+      "componentName" : "forceCommunity:recordHomeTabs",
+      "id" : "377554be-2f3f-4ba6-994d-f2d0283ce5ff",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "336825b5-d4a8-4965-8260-cdcdc5791157",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "f595308c-5925-44c3-9022-c4cc1d026a59",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "c63cba05-332b-4caa-bd4e-6bf38d043799",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9c5c737f-d4c0-4a9d-9f63-bdbc8e6f21b1",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-701"
+}

@@ -1,0 +1,46 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "b6bdf482-c5b3-4ebb-82ac-11dbe2e8ab5c",
+  "label" : "Seguimiento Contrato List",
+  "regions" : [ {
+    "id" : "3772a038-6ca5-4cd7-ad41-aebbf60aa560",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "enableInlineEdit" : true,
+        "filterName" : "{!filterId}",
+        "layout" : "FULL",
+        "pageSize" : 25,
+        "scope" : "{!objectName}",
+        "showActionBar" : true,
+        "showChartsPanel" : true,
+        "showDisplay" : "showall",
+        "showFilterPanel" : true,
+        "showImageIcon" : true,
+        "showManualRefreshButton" : true,
+        "showObjectName" : true,
+        "showPinnedList" : true,
+        "showSearchBar" : true
+      },
+      "componentName" : "forceCommunity:objectHome",
+      "id" : "e9ab58ae-63b6-4fb9-a269-a447d15a7224",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "09aef427-024a-40b0-a2e8-f1120a7522ff",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "4d9330e8-904b-416e-9760-f14bd16e044d",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-a0a"
+}

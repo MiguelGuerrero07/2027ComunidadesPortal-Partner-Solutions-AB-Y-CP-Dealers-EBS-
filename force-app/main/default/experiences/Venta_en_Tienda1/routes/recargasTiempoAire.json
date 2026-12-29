@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "3914948b-54f2-4478-a028-3e5ff8c53db1",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Recargas_Tiempo_Aire__c",
+  "id" : "d06461b0-09bd-4255-801c-3b84e44c598b",
+  "label" : "Recargas Tiempo Aire",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-recargas-tiempo-aire",
+  "type" : "route",
+  "urlPrefix" : "recargas-tiempo-aire"
+}

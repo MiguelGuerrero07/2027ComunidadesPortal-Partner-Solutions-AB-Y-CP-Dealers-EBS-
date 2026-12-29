@@ -1,0 +1,23 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "c3906637-cd19-48c4-adc7-5e3d51bf8424",
+  "label" : "Transmisión Related List",
+  "regions" : [ {
+    "id" : "d2f6f3e8-9af7-4c9a-8bef-f630b681ab13",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "ab7c1557-e302-4d69-8f50-0e26614f8b7a",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "d2c38ccc-3911-471f-86a0-42e9979f10e3",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-0Fq"
+}

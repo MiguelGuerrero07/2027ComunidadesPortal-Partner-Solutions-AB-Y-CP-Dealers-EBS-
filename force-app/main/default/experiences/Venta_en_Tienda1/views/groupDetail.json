@@ -1,0 +1,53 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "2ed99c86-1249-45d3-a486-988e73edb73a",
+  "label" : "Group Detail",
+  "regions" : [ {
+    "id" : "4c1782d9-7f34-410a-8f02-ce21bada3e91",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "detailsTabLabel" : "Details",
+        "engagementManagersOnly" : false,
+        "engagementTabLabel" : "Engagement",
+        "feedTabLabel" : "Feed",
+        "recordId" : "{!recordId}",
+        "relatedTabLabel" : "Related"
+      },
+      "componentName" : "forceCommunity:groupRecordHomeTabs",
+      "id" : "6f3f76d8-9075-4030-a5a5-01c0217dd538",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "34b308bd-01bb-4d25-8b18-d1e0f7321269",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "4917404f-eda7-4783-b79a-69d9d7b359b0",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "8e712ebd-6577-46b0-aeef-b9ed1c7e1c9b",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8a65fa68-2083-4df7-a015-c47b02fa9090",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-0F9"
+}

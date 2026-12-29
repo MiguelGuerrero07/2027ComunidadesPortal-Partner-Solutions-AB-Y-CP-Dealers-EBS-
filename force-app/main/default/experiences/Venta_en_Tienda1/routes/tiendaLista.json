@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "b02b6970-5b1e-47c0-b1a7-96c767bd1965",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Tienda_Lista__c",
+  "id" : "ba4b04ed-f44b-4d63-9e53-4e4a12b97736",
+  "label" : "Tienda Lista",
+  "objectApiName" : "CCP_Tienda__c",
+  "routeType" : "list-a20",
+  "type" : "route",
+  "urlPrefix" : "ccp-tienda"
+}

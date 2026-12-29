@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "55b74bb6-5169-4496-a1f6-8f306fab3637",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "list_a22__c",
+  "id" : "b6486a8c-80ac-4b8b-918e-aed0c9a66067",
+  "label" : "Dirección de Entrega List",
+  "objectApiName" : "CCP_Direccionesentrega__c",
+  "routeType" : "list-a22",
+  "type" : "route",
+  "urlPrefix" : "ccp-direccionesentrega"
+}

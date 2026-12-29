@@ -1,0 +1,185 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsTwoCol84Layout",
+  "dataProviders" : [ ],
+  "id" : "0ea5585c-21de-4f83-b1aa-f5e0f1f4529e",
+  "label" : "CCP_CotizacionSite_Pospago",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "QuoteNumber",
+        "field03Name" : "ExpirationDate",
+        "field04Name" : "IsSyncing",
+        "field05Name" : "CCP_DeliveryMethod__c",
+        "field06Name" : "CCP_TotalShoppingCart__c",
+        "field07Name" : "CCP_ShoppingCartId__c",
+        "objectIcon" : "standard:quote",
+        "objectName" : "Quote",
+        "panelTitle" : "Cotización"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "e61e4e23-b54d-492e-8cae-d39add0ec380",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8bc75eb8-47f3-40f5-8523-f90e164ce383",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "7fa8f2ba-0bd3-4244-8f38-2dd8927fbfb1",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "c27be2e5-d975-4457-a9a6-d4d936165289",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Detalles"
+          }, {
+            "UUID" : "9cfd7caf-60c7-44c3-b58b-f041428c41b4",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Actividad"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "7fa8f2ba-0bd3-4244-8f38-2dd8927fbfb1",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "ac8d2a1f-88c6-47e4-96b9-bfb39eff78dd",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "c27be2e5-d975-4457-a9a6-d4d936165289",
+        "regionLabel" : "Detalles",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:activityPanel",
+          "id" : "1315e3a5-5d16-49e2-b11c-ce378547f94d",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "9cfd7caf-60c7-44c3-b58b-f041428c41b4",
+        "regionLabel" : "Actividad",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c4710efc-6a77-4bfa-928f-5f3905139419",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "relatedListApiName" : "Orders",
+        "relatedListComponentOverride" : "GRID",
+        "width" : "MEDIUM"
+      },
+      "componentName" : "forceCommunity:responsiveRelatedListSingle",
+      "id" : "c92e5922-843e-43a3-851f-6cbf563ae025",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "defaultNumberofRecordsToDisplay" : 4,
+        "defaultRecordType" : "",
+        "displayType" : "Tile 1",
+        "filter" : "",
+        "hideOnNoRecord" : false,
+        "iconName" : "standard:orders",
+        "layoutType" : "1 Column",
+        "maxNumberofRecordsToDisplay" : 50,
+        "newRecord" : "",
+        "objectAPIName" : "Order",
+        "parentField" : "QuoteId",
+        "parentObjectIdField" : "Id",
+        "relatedListName" : "CCP_OrderPospago",
+        "showHeader" : true,
+        "showMenuAction" : false,
+        "showRefreshButton" : true,
+        "sort" : "CreatedDate DESC",
+        "title" : "Pedidos"
+      },
+      "componentName" : "CMTD:EnhancedRelatedList",
+      "id" : "2ae4832b-46bd-46fd-a3cf-0d9a91d2da4a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "defaultNumberofRecordsToDisplay" : 4,
+        "defaultRecordType" : "",
+        "displayType" : "Tile 1",
+        "filter" : "",
+        "hideOnNoRecord" : false,
+        "iconName" : "standard:quotes",
+        "layoutType" : "1 Column",
+        "maxNumberofRecordsToDisplay" : 50,
+        "newRecord" : "",
+        "objectAPIName" : "QuoteLineItem",
+        "parentField" : "QuoteId",
+        "parentObjectIdField" : "Id",
+        "relatedListName" : "CCP_QLIPospago",
+        "showHeader" : true,
+        "showMenuAction" : false,
+        "showRefreshButton" : true,
+        "sort" : "CreatedDate DESC",
+        "title" : "Productos de la cotización"
+      },
+      "componentName" : "CMTD:EnhancedRelatedList",
+      "id" : "e2805767-c128-487c-b3d1-23bdf8b43e19",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "14bd89b5-44db-4f22-9978-87ce9618a5eb",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "a7bd22c6-964e-44eb-8f09-9911c45aeca1",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2fc756a2-9890-4719-820f-045727c0e596",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "23fa8459-ece4-4671-97d9-38ba44531eb9",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-0Q0"
+}

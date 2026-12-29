@@ -1,0 +1,57 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "95e8e20d-8d8b-4cd7-8a02-bb9ee5e64a3d",
+  "label" : "Buscar cliente",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "astro1.png",
+        "textTip" : "¡Recuerda buscar al cliente antes de crear un duplicado en Salesforce!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "53122cc7-c0b1-43b6-b4fd-19b5251832e5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "67eeb2e6-d1a2-41c2-860c-a9eb60937acd",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:CCP_BusquedaCliente_lcp",
+      "id" : "7bf43f77-5646-4651-b23a-6a4915150785",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9bad5403-57ae-4310-8f0d-01c8b44a7ad4",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "ecc9b3dc-5532-4751-b635-f46c53b6c05a",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Buscar cliente"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "3b0b75ca-a554-4495-acfc-e09e336c57de",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7388ce82-87db-491a-8c51-b07b5df02b87",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-buscar-cliente"
+}

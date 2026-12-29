@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "e0b4c138-24c6-4238-8fb1-b677ff2e0903",
+    "propertyOverrides" : {
+      "activeViewId" : "7aee355b-f5f9-4974-870a-fb011115358a"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_SfAccountEnterprisePiaDetail_Page",
+  "id" : "3bbe4021-ae74-4627-842f-1df39417314e",
+  "type" : "experienceVariation"
+}

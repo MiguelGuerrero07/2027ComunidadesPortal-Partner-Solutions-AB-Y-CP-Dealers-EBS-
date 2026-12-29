@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "af7d9e20-6f94-4d30-8e6e-34def9a4fde5",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Solicitud_de_Paternidad_Lista_relacionad__c",
+  "id" : "790d9e1b-deb0-461d-9798-96dba1e12789",
+  "label" : "Solicitud de Paternidad Lista relacionada",
+  "objectApiName" : "Solicitud_de_Paternidad__c",
+  "routeType" : "relatedlist-a0D",
+  "type" : "route",
+  "urlPrefix" : "solicitud-de-paternidad"
+}

@@ -1,0 +1,68 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "5b7ae21c-edcd-4519-a5ab-672fc5e11404",
+  "label" : "SfBiometricPiasEnterprise",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "9cd54915-52a9-496a-9ccd-54f7b557e45c",
+          "columns" : [ {
+            "UUID" : "aa946ca9-e2f3-4757-aaf0-d443a1a9eb10",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "9cd54915-52a9-496a-9ccd-54f7b557e45c",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:sfBiometrics",
+          "id" : "5333b88f-f58a-41b2-ba57-09fa9f08c398",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "aa946ca9-e2f3-4757-aaf0-d443a1a9eb10",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "12069769-0d14-4b5c-8147-b849cbee33a9",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "SfBiometricPiasEnterprise"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "3fd3c2cb-91d5-4eb8-aaa6-ca3a31cdb325",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "e3a35748-793b-4924-8eaa-17493a22af6d",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-sfbiometricpiasenterprise"
+}

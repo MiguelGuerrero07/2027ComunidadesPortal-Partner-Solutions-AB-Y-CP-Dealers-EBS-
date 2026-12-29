@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "295fbb3b-7b04-416d-82dc-b538847bc333",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Lista_de_precios_Detalle__c",
+  "id" : "63501041-9f7a-44b7-afcf-e0654581a2c8",
+  "label" : "Lista de precios Detalle",
+  "routeType" : "detail-01s",
+  "type" : "route",
+  "urlPrefix" : "pricebook2"
+}

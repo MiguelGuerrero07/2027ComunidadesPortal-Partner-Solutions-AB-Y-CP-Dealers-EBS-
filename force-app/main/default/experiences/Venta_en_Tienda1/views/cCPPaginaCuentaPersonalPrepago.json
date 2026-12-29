@@ -1,0 +1,104 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "03a8d3b5-2c60-4af9-953d-a01f1e086124",
+  "label" : "CCP_PaginaCuentaPersonalPrepago",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "PersonHomePhone",
+        "field03Name" : "PersonEmail",
+        "field04Name" : "ShippingAddress",
+        "field05Name" : "CCP_BlackOut__pc",
+        "field06Name" : "CCP_CustomerID__c",
+        "field07Name" : "CCP_TipoCliente__pc",
+        "field08Name" : "",
+        "field09Name" : "",
+        "field10Name" : "",
+        "objectIcon" : "standard:account",
+        "objectName" : "Account",
+        "panelTitle" : "Cuenta personal"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "0b5c60a7-b26c-40fa-80f9-872ba05bc5a2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3db08125-2c32-4e26-bbef-df3842531a98",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "b0181400-db18-4c0d-8d3e-d0de61993fbc",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "3a2592dc-bb36-4fe7-8825-f79e1b447972",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "defaultNumberofRecordsToDisplay" : 4,
+        "defaultRecordType" : "",
+        "displayType" : "Tile 1",
+        "filter" : "",
+        "hideOnNoRecord" : false,
+        "iconName" : "standard:opportunity",
+        "layoutType" : "2 Columns",
+        "maxNumberofRecordsToDisplay" : 50,
+        "newRecord" : "",
+        "objectAPIName" : "Opportunity",
+        "parentField" : "AccountId",
+        "parentObjectIdField" : "Id",
+        "relatedListName" : "CCP_OportunidadesPospago",
+        "showHeader" : true,
+        "showMenuAction" : false,
+        "showRefreshButton" : true,
+        "sort" : "CreatedDate DESC",
+        "title" : "Oportunidades"
+      },
+      "componentName" : "CMTD:EnhancedRelatedList",
+      "id" : "50bf7eb5-b7f0-4753-906a-40b70ed76e2c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_ActivosCliente_lwc",
+      "id" : "cc9eac5f-98d5-4614-848f-083296d10a2b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6d130fc3-4fe5-45ec-9f69-727fd90e68ff",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "ba14ff13-5d10-4535-98c4-4acfee73d254",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "1ddaafc4-7dee-43ca-b3df-bf89c4e9ccd3",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "35bd6ed7-32e5-49ef-aa47-2d80bbca1791",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-001"
+}

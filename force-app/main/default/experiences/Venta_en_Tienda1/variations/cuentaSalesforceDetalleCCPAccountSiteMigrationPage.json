@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "7bd5d666-334f-44a5-8c51-b9e5c7df46e1",
+    "propertyOverrides" : {
+      "activeViewId" : "084a2899-cda6-4b2f-abb7-3347d5166625"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_CCP_AccountSite_Migration_Page",
+  "id" : "9a70d965-53db-485e-8ba9-d545d5444cce",
+  "type" : "experienceVariation"
+}

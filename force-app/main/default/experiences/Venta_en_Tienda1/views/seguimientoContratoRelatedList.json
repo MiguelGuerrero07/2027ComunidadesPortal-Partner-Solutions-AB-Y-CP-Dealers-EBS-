@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "3f4c74cd-65dc-4cc6-9ada-a33abc368861",
+  "label" : "Seguimiento Contrato Related List",
+  "regions" : [ {
+    "id" : "8546d98a-5a3d-4066-8402-65718bcfd8bf",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "7d164f60-1595-43bb-8047-a741e49783a8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a8e2ddf9-78f2-46d6-a279-736ea4de7a3c",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "55b4bb8c-a8e0-4342-8001-626e01177a64",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a0a"
+}

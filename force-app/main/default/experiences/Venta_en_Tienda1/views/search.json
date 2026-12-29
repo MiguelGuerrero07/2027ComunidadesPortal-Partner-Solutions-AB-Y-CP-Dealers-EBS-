@@ -1,0 +1,48 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "362f766c-2f2f-4345-9b22-66def2550aa0",
+  "label" : "Search",
+  "regions" : [ {
+    "id" : "b4f34439-f0be-427b-ad97-d52df3d508aa",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "scopes" : [ {
+          "isPublic" : false,
+          "name" : "Lead"
+        }, {
+          "isPublic" : false,
+          "name" : "Opportunity"
+        }, {
+          "isPublic" : false,
+          "name" : "Account"
+        }, {
+          "isPublic" : false,
+          "name" : "Asset"
+        } ],
+        "searchResultFiltering" : true,
+        "searchTerm" : "{!term}",
+        "showTopResults" : true
+      },
+      "componentName" : "forceCommunity:search",
+      "id" : "cd4ffced-3978-46c3-b379-6da2c177860a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3d659680-c7e7-4717-971a-f67154e77bee",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "fb956f2c-6c07-4ab0-ba63-075f680ce23c",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "global-search"
+}

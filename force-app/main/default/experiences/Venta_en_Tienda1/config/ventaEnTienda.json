@@ -1,0 +1,18 @@
+{
+  "forgotPasswordRouteId" : "c950933d-8583-4fdb-acbc-eb3755f84804",
+  "isAvailableToGuests" : false,
+  "isFilteredComponentsView" : false,
+  "isProgressiveRenderingEnabled" : false,
+  "loginAppPageId" : "530c32e8-b41c-4e03-bd77-98df466ff989",
+  "mainAppPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "preferredDomain" : "none",
+  "selfRegistrationRouteId" : "b55ad721-6225-4302-8b55-79269e3ac5be",
+  "trustedSitesForScript" : [ {
+    "id" : "6e11d73c-4fd0-458a-bf8f-150e6b5e5485",
+    "isActive" : true,
+    "trustedSiteName" : "walkme",
+    "trustedSiteUrl" : "https://*.walkme.com",
+    "type" : "trustedSitesForScripts"
+  } ],
+  "type" : "site"
+}

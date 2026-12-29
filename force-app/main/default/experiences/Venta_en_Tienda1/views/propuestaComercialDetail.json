@@ -1,0 +1,186 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "648f7af2-c3b9-45ca-afbc-4a9374de9467",
+  "label" : "Propuesta Comercial Detail",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "flowArguments" : "[{\"label\":\"IdPropuesta\",\"dataType\":\"String\",\"supportsRecordId\":true,\"value\":\"{!Record.Id}\"},{\"label\":\"recordId\",\"dataType\":\"SObject\",\"supportsRecordId\":true,\"value\":\"{!Record.Id}\"}]",
+        "flowName" : "A_MF_Coberura_Prev"
+      },
+      "componentName" : "forceCommunity:flowCommunity",
+      "id" : "9daf4fea-d92d-4067-b756-404954dfd449",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "8545e2b0-8db6-4a65-89ea-a77808bf91e5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:pathAssistant",
+      "id" : "e91e384f-6fe8-4963-b4db-3186e0829dce",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f6095486-52d6-4ea7-8dc8-6eb5eb227414",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "3e61ee0b-2df7-440b-bb49-14ea59a73a15",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "34bce224-4a94-43c4-b27d-d9db9e89aa89",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Selección de equipos"
+          }, {
+            "UUID" : "05dd030e-a183-4b2b-9244-daed70a84b5b",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Detalles"
+          }, {
+            "UUID" : "b367cd4c-1558-4416-b5a9-6e9f39e3d1f3",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "3",
+            "tabName" : "Aprobaciones"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "3e61ee0b-2df7-440b-bb49-14ea59a73a15",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "height" : "1700",
+            "pageName" : "PropuestaConsolidado",
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:visualforcePage",
+          "id" : "f624cba6-d7fb-411d-afa3-e71596bae758",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "height" : "300",
+            "pageName" : "appomni__AppOmni",
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:visualforcePage",
+          "id" : "c09daa15-f52c-46d3-840a-752143c9700e",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "34bce224-4a94-43c4-b27d-d9db9e89aa89",
+        "regionLabel" : "Selección de equipos",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "bbd0a7a2-ac5d-4f7d-9c81-edd054ccae6b",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "05dd030e-a183-4b2b-9244-daed70a84b5b",
+        "regionLabel" : "Detalles",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "relatedListApiName" : "ProcessSteps",
+            "relatedListComponentOverride" : "ADVGRID",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:responsiveRelatedListSingle",
+          "id" : "694c8eef-5f0b-4d86-86f1-3a286fde9f88",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "b367cd4c-1558-4416-b5a9-6e9f39e3d1f3",
+        "regionLabel" : "Aprobaciones",
+        "regionName" : "3",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "46b9dac2-0ed8-4e4c-a2f8-0ad335f39ae6",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "relatedListApiName" : "CombinedAttachments",
+        "relatedListComponentOverride" : "GRID",
+        "width" : "MEDIUM"
+      },
+      "componentName" : "forceCommunity:responsiveRelatedListSingle",
+      "id" : "1bc2506a-d56a-48ab-97dd-a7a0ecc0b129",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "relatedListApiName" : "Contratos__r",
+        "relatedListComponentOverride" : "GRID",
+        "width" : "MEDIUM"
+      },
+      "componentName" : "forceCommunity:responsiveRelatedListSingle",
+      "id" : "a8bad664-7a69-4ab6-9340-509821a7e375",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8467a793-afbe-42e6-9208-e8b1d413fc43",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "684190a3-53f9-494b-8d88-345019ba2f57",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "7ab0932d-758c-472c-8531-7d4b5c48ad1b",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-a1t"
+}

@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "56da2e71-609a-4969-a9b4-f017582257ef",
+    "propertyOverrides" : {
+      "activeViewId" : "5a489bbb-6b8e-4b0c-bdbe-f3d72f00eb8b"
+    },
+    "targetId" : "757dc0e9-fdf5-451b-9c14-b7a953dc2233",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Pedido_Detalle_CCP_OrderSite_Pospago_Page",
+  "id" : "e097a15d-f6a1-45e5-b738-e7d9350cd4c0",
+  "type" : "experienceVariation"
+}

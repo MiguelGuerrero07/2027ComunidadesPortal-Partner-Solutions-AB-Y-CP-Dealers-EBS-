@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "d76b2f66-bb07-4a27-9b1b-53c48caf9d85",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Inventario_OFA_Lista_relacionada__c",
+  "id" : "6b7cd3bd-31fd-4ee1-89a5-370122302533",
+  "label" : "Inventario OFA Lista relacionada",
+  "objectApiName" : "CCP_InventarioOFA__c",
+  "routeType" : "relatedlist-a1y",
+  "type" : "route",
+  "urlPrefix" : "ccp-inventarioofa"
+}

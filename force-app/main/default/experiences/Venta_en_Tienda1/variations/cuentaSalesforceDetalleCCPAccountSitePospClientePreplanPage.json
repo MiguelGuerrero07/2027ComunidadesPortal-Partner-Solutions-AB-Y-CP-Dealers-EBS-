@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "ad0310eb-4f06-47a5-8315-05a4d1c647b8",
+    "propertyOverrides" : {
+      "activeViewId" : "7638facc-7bea-4278-840e-08b54602814b"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_CCP_AccountSite_Posp_ClientePreplan_Page",
+  "id" : "7c4d4cb2-fdeb-4e3a-8706-0e9b24714611",
+  "type" : "experienceVariation"
+}

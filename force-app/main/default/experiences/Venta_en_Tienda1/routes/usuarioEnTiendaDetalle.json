@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "2f8fa910-40e7-4c21-b7ed-78813829f7c1",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Usuario_en_Tienda_Detalle__c",
+  "id" : "074ccbfd-7427-42fc-8ce6-3e58235fc131",
+  "label" : "Usuario en Tienda Detalle",
+  "objectApiName" : "CCP_UsuariosTienda__c",
+  "routeType" : "detail-a21",
+  "type" : "route",
+  "urlPrefix" : "ccp-usuariostienda"
+}

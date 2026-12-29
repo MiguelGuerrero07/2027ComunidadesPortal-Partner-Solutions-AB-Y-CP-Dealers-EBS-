@@ -1,0 +1,166 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "b5ab9029-b133-404b-b764-0cceaa44a0da",
+  "label" : "CCP_AccountSite_Posp_New",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "CCP_RFC__c",
+        "field03Name" : "PersonHomePhone",
+        "field04Name" : "PersonEmail",
+        "field05Name" : "ShippingAddress",
+        "field06Name" : "CCP_BlackOut__pc",
+        "field07Name" : "CCP_CustomerID__c",
+        "field08Name" : "CCP_TipoCliente__pc",
+        "objectIcon" : "standard:account",
+        "objectName" : "Account",
+        "panelTitle" : "Cuenta personal"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "7a9508ed-f8b3-4c3d-939d-dce90de7f676",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:CCP_ValBuroCredito_lpc",
+      "id" : "3bb3f9bd-d504-4fc3-9886-e6dc00860002",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "iccidMinimunNumberOfDigits" : 18,
+        "imeiExactNumberOfDigits" : 15,
+        "objectApiName" : "Account",
+        "recordId" : "{!recordId}",
+        "validateSku" : true
+      },
+      "componentName" : "c:ccp_FlujoVentasEquipoAcordeon_lwc",
+      "id" : "d5b97bcc-7937-45aa-b3ae-0d28c0ec2baf",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_GeneradorPDF_lwc",
+      "id" : "11e82f61-0fc2-40ea-8dcc-1a49b50dfed6",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1825ec37-6607-413b-83a5-b07799814b06",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "CCP_TipoDeFacturacion__c",
+        "field02Name" : "",
+        "field03Name" : "",
+        "field04Name" : "",
+        "field05Name" : "",
+        "field06Name" : "",
+        "field07Name" : "",
+        "field08Name" : "",
+        "field09Name" : "",
+        "field10Name" : "",
+        "objectIcon" : "standard:account",
+        "objectName" : "Account",
+        "panelTitle" : "Tipo de cliente"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "0c74b534-164e-4b10-995e-646b3e61f5ff",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_CuentaCliente_lwc",
+      "id" : "f958930a-3726-4deb-b302-3641da5b07b7",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9bdbeab6-57bc-44bd-86c1-32c23ac5e704",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "cambianauta1.png",
+        "textTip" : "¡La vista 360 estará disponible en clientes con lineas Activas!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "cba66771-4c9f-4c3c-9367-f2106ac3e853",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0a10abed-3ae5-45ca-acec-68e26324b6bc",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "defaultNumberofRecordsToDisplay" : 4,
+        "defaultRecordType" : "",
+        "displayType" : "Tile 1",
+        "filter" : "",
+        "hideOnNoRecord" : false,
+        "iconName" : "standard:opportunity",
+        "layoutType" : "2 Columns",
+        "maxNumberofRecordsToDisplay" : 50,
+        "newRecord" : "",
+        "objectAPIName" : "Opportunity",
+        "parentField" : "AccountId",
+        "parentObjectIdField" : "Id",
+        "relatedListName" : "CCP_OportunidadesPospago",
+        "showHeader" : true,
+        "showMenuAction" : false,
+        "showRefreshButton" : true,
+        "sort" : "CreatedDate DESC",
+        "title" : "Oportunidades"
+      },
+      "componentName" : "CMTD:EnhancedRelatedList",
+      "id" : "b7fd49a8-729d-4461-88f5-4825a3d0f8e9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f3d68636-c62c-48b7-9fa0-235b7a0fe013",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "00c68c3b-2375-4ecf-a67d-e44f5498b225",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2ee45207-25f6-4c29-b3b7-7feb5aa80801",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "519cc4b3-44e7-48d6-9d78-adc783202af0",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-001"
+}

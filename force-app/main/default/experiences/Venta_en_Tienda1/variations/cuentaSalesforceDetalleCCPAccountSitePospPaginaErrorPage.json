@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "33ea2d94-f288-4c73-bfbd-521a29721c04",
+    "propertyOverrides" : {
+      "activeViewId" : "927538f4-2090-413e-8eaf-78c2ee7d4df2"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_CCP_AccountSite_Posp_PaginaError_Page",
+  "id" : "ab9aeceb-dfe3-40c0-9e2e-99da4af5f726",
+  "type" : "experienceVariation"
+}

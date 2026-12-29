@@ -1,0 +1,88 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "39f6bda2-dbed-4a59-8df5-01ecd8fe3cca",
+  "label" : "CCP_AccountSite_Posp_Duplicado",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "CCP_TipoDeIDPersonal__pc",
+        "field03Name" : "CCP_NumeroID__pc",
+        "field04Name" : "CCP_DuplicadoAMDOCS__c",
+        "field05Name" : "CCP_RFC__c",
+        "field06Name" : "",
+        "field07Name" : "",
+        "field08Name" : "",
+        "field09Name" : "",
+        "objectIcon" : "standard:first_non_empty",
+        "objectName" : "Account",
+        "panelTitle" : "Cuenta duplicada"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "f375e9cd-330e-4006-b5c2-0f8f9cbb2aa3",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8a3c1f92-8f13-4123-b73a-0bc3d2eb2fe5",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "734c4d63-bda9-4467-b63f-f466a7729e3d",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "message" : "El cliente se detectó como duplicado en AMDOCS durante su creación."
+      },
+      "componentName" : "c:WarningMessage",
+      "id" : "1f06c28d-7a88-40e0-be26-2b14d521d853",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6d58d2d2-807c-4b97-b9a3-73f4ce88540d",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "cambianauta1.png",
+        "textTip" : "¡favor de seguir el proceso de adición!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "96beca7f-3766-497b-8020-a4d817f18927",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "34571890-9b87-4792-b30a-ec453a550b26",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "419d0499-bd55-474d-859a-d4efdef8f24a",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "e7bff88d-6cd6-4959-b4d8-fb113c49c278",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f6cba6d6-94db-40a7-84d3-00b7c278c95a",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-001"
+}

@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "e630c2ba-1c6a-43d6-b81d-15952e75122d",
+    "propertyOverrides" : {
+      "activeViewId" : "b5ab9029-b133-404b-b764-0cceaa44a0da"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_CCP_AccountSite_Posp_Paso345_Page",
+  "id" : "1fd4866b-9ed7-42ad-b891-77fd35bf8047",
+  "type" : "experienceVariation"
+}

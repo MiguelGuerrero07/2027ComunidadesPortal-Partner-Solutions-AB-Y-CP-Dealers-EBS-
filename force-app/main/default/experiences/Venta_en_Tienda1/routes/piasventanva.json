@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "a00523f9-32cf-46af-898e-40c72d00d0e9",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Piasventanva__c",
+  "id" : "2b3c4188-f67f-4501-866c-6da55401a16d",
+  "label" : "Piasventanva",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-piasventanva",
+  "type" : "route",
+  "urlPrefix" : "piasventanva"
+}

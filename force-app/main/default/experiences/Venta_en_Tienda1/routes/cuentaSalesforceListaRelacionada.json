@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "bf9852dc-ecf0-4569-bc58-a0b6c51dce7b",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Cuenta_Salesforce_Lista_relacionada__c",
+  "id" : "d4f958a8-05cb-49d7-84d2-a754e34d5c70",
+  "label" : "Cuenta Salesforce Lista relacionada",
+  "routeType" : "relatedlist-001",
+  "type" : "route",
+  "urlPrefix" : "account"
+}

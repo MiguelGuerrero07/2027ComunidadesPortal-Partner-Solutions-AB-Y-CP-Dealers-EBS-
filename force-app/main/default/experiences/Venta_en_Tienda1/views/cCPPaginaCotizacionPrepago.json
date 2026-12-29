@@ -1,0 +1,125 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "afef3f19-a84b-408a-9960-68e53322bf0d",
+  "label" : "CCP_PaginaCotizacionPrepago",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "4cac1a74-79ea-4752-860e-d1c30e879b83",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "da5631b2-d5e0-4cb5-a277-97a426530ce9",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "e30ad029-89b9-4873-8dd0-61b01b7d55d0",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "ca65166b-51e2-4710-a265-3eecf5211781",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Relacionado"
+          }, {
+            "UUID" : "74d8a5ed-50cc-4874-80cc-7c65ead8a5a0",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Detalles"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "e30ad029-89b9-4873-8dd0-61b01b7d55d0",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "defaultNumberofRecordsToDisplay" : 4,
+            "defaultRecordType" : "",
+            "displayType" : "Tile 1",
+            "filter" : "",
+            "hideOnNoRecord" : false,
+            "iconName" : "standard:quotes",
+            "layoutType" : "1 Column",
+            "maxNumberofRecordsToDisplay" : 50,
+            "newRecord" : "",
+            "objectAPIName" : "QuoteLineItem",
+            "parentField" : "QuoteId",
+            "parentObjectIdField" : "Id",
+            "relatedListName" : "CCP_QLIPospago",
+            "showHeader" : true,
+            "showMenuAction" : false,
+            "showRefreshButton" : true,
+            "sort" : "CreatedDate DESC",
+            "title" : "Productos de la cotización"
+          },
+          "componentName" : "CMTD:EnhancedRelatedList",
+          "id" : "48cf461b-c792-4770-b970-9bc23d171ea5",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "ca65166b-51e2-4710-a265-3eecf5211781",
+        "regionLabel" : "Relacionado",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "1cd7a4c5-69b3-4853-aca6-a5edf7de2b6e",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "74d8a5ed-50cc-4874-80cc-7c65ead8a5a0",
+        "regionLabel" : "Detalles",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "96d6baae-d82f-43f2-b737-ff94fb2b16cf",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "206689e9-5694-4c15-a1ae-d2b9c5983a79",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "cffab3a4-d6de-4e92-a881-c7a354b77c40",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a191af05-ba7f-4159-a383-bff2f53b71b8",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-0Q0"
+}

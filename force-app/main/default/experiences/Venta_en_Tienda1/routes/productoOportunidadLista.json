@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "cd6c6871-676a-4ee6-8de5-2cc2009ae19e",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Producto_Oportunidad_Lista__c",
+  "id" : "aef46959-7a1e-45bc-8aac-68605ef06552",
+  "label" : "Producto Oportunidad Lista",
+  "objectApiName" : "Producto_Oportunidades__c",
+  "routeType" : "list-a1h",
+  "type" : "route",
+  "urlPrefix" : "producto-oportunidades"
+}

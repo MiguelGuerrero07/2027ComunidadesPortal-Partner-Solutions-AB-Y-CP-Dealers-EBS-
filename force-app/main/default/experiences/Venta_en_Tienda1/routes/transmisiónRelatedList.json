@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "c3906637-cd19-48c4-adc7-5e3d51bf8424",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "relatedlist_0Fq",
+  "id" : "004a20e5-108d-45e1-bfd8-ab87a1baba30",
+  "label" : "Transmisión Related List",
+  "routeType" : "relatedlist-0Fq",
+  "type" : "route",
+  "urlPrefix" : "streams"
+}

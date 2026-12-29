@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "2bffe176-2a1b-4512-90a0-99f46bb7b9e9",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Cotizacionnva__c",
+  "id" : "a79640cb-3af5-4266-915c-f58c406ecc11",
+  "label" : "Cotizacionnva",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-cotizacionnva",
+  "type" : "route",
+  "urlPrefix" : "cotizacionnva"
+}

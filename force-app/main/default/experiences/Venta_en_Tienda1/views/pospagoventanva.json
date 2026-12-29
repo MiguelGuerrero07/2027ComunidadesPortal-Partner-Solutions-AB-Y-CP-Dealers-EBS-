@@ -1,0 +1,78 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "bd5d5480-3213-4e54-859b-ec04e3c7e652",
+  "label" : "Pospagoventanva",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "1f24ffd6-3824-4660-8ba3-307496b045cc",
+          "columns" : [ {
+            "UUID" : "df5bf2ed-d270-46e1-bff8-fa9c3aab924a",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "1f24ffd6-3824-4660-8ba3-307496b045cc",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "mascot" : "cloudy2.png",
+            "textTip" : "¡Vamos adelante con tu Nueva venta Pospago!"
+          },
+          "componentName" : "c:ccp_MascotWithTip_lwc",
+          "id" : "5c5b883f-6ee8-49e2-9198-fbd44ba8775d",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_CreaClientePospagoDesdeFlow_lwc",
+          "id" : "c59a0717-13a4-44bf-b071-d08123586799",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "df5bf2ed-d270-46e1-bff8-fa9c3aab924a",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "78569c6a-87d2-4e33-a968-ef318d41867f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Nueva venta Pospago"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "f267086e-e038-4c0b-aa56-42d2beca06c5",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "701620a4-13cb-4c97-ace7-c530158e81c8",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-pospagoventanva"
+}

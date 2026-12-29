@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "576fa274-6c5f-43f0-8f90-5f3716cefa2b",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Contrato_Detalle__c",
+  "id" : "f5dccee5-d79b-4861-a387-adca7fafd681",
+  "label" : "Contrato Detalle",
+  "objectApiName" : "Contract__c",
+  "routeType" : "detail-a11",
+  "type" : "route",
+  "urlPrefix" : "contract"
+}

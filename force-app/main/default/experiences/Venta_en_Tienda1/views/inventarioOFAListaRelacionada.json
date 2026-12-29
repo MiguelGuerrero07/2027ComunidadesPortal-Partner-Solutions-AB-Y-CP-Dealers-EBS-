@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "d76b2f66-bb07-4a27-9b1b-53c48caf9d85",
+  "label" : "Inventario OFA Lista relacionada",
+  "regions" : [ {
+    "id" : "1b662f60-2c42-4ee9-9996-3bf16c543bc8",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "41ff1723-132d-4c7f-81a4-84d891bc2376",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "cab026b7-c05b-4104-ba80-ace08457f725",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "7b83067a-e1ae-473f-8ad0-ef2f70488dc8",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a1y"
+}

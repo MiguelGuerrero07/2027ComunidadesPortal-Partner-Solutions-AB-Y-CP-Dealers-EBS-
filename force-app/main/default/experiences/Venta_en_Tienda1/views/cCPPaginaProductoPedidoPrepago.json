@@ -1,0 +1,142 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsTwoCol66Layout",
+  "dataProviders" : [ ],
+  "id" : "09b2517c-e0aa-4fc5-b35c-a202bc95b237",
+  "label" : "CCP_PaginaProductoPedidoPrepago",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "7525c494-881c-4e58-8254-9dbff5ca3a8c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "4d7ee513-959b-42ef-92db-0eb5e47db139",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "deviceButtonTitle" : "Ver Factura Equipo",
+        "recordId" : "{!recordId}",
+        "showSimButton" : true,
+        "simButtonTitle" : "Ver Factura SIM"
+      },
+      "componentName" : "c:ccp_VerMultiplesFacturas_lwc",
+      "id" : "370e70b9-be8b-47bb-8047-824988e02f5f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "5d726dd1-993e-4a87-a9c5-5ca675af57a5",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "87b4dace-b062-4795-b570-5511b0dc5f3d",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Facturas"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "5d726dd1-993e-4a87-a9c5-5ca675af57a5",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "relatedListApiName" : "InformacionFacturas__r",
+            "relatedListComponentOverride" : "GRID",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:responsiveRelatedListSingle",
+          "id" : "9645df05-7bc2-4ea9-ba3b-e20be68dfe12",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "87b4dace-b062-4795-b570-5511b0dc5f3d",
+        "regionLabel" : "Facturas",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "70275d7f-c21a-4fe2-9af4-fa4331da0dd1",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "c4443e80-b52e-4646-9c25-c1c857498ab1",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "929a1356-be38-47ab-a3ec-ec307a4fdcdd",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Detalles"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "c4443e80-b52e-4646-9c25-c1c857498ab1",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "b849b76f-83d1-4c6f-bb69-995fccf93524",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "929a1356-be38-47ab-a3ec-ec307a4fdcdd",
+        "regionLabel" : "Detalles",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "9150f48f-4d24-4259-b08e-9815bd1ede88",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "2df6bb3f-8e20-4209-922d-d914abd8f500",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "95c0a791-3780-4ed8-88a7-5d6bcd9e597d",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "56e226a6-c34c-4d85-8a86-4ecbbbfd3ff1",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-802"
+}

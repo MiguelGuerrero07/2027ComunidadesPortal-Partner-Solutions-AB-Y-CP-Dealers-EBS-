@@ -1,0 +1,61 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "a00523f9-32cf-46af-898e-40c72d00d0e9",
+  "label" : "Piasventanva",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "astro1.png",
+        "textTip" : "¡Vamos adelante con tu Nueva venta PIAs!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "1c357777-994c-4b2c-a828-46801c704bf5",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f2b982e8-0204-410f-9f04-d60be4db6863",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:ccp_CreaClientePospagoDesdeFlow_lwc",
+      "id" : "711667d1-48dd-4dc0-a089-4870a7d5443c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "44bc9e9b-b2a9-48d8-9b69-347ac53e3b4b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "b9b26a3b-0a9a-459b-9814-c59a290175e8",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Nueva venta PIAs"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "1fceb84e-6b2d-4ff2-8adb-e702bdf43964",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "35343bab-adfc-4642-924a-3117bd1e9a5a",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "id" : "6a0d01c2-2f71-4ec2-bdc6-a659169d87fa",
+    "regionName" : "sidebar",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-piasventanva"
+}

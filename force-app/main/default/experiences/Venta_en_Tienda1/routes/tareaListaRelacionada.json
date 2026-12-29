@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "0a477ac1-c6cf-4091-819c-a6dec9a7e404",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Tarea_Lista_relacionada__c",
+  "id" : "fe2bf015-4bd1-4b7d-bd45-b9e4b0b6427a",
+  "label" : "Tarea Lista relacionada",
+  "routeType" : "relatedlist-00T",
+  "type" : "route",
+  "urlPrefix" : "task"
+}

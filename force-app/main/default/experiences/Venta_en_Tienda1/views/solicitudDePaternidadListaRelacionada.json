@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "af7d9e20-6f94-4d30-8e6e-34def9a4fde5",
+  "label" : "Solicitud de Paternidad Lista relacionada",
+  "regions" : [ {
+    "id" : "78345593-b179-4aa6-bc7c-079e43832013",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "d2616959-d6e3-46db-8253-dbb396cf79c2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f9846317-7533-4450-bab3-fcb621f07005",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "5131e6e6-ccd5-4b46-add1-4ae91774ad69",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a0D"
+}

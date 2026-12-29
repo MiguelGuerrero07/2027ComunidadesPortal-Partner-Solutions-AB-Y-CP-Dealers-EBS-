@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "596d0aef-baf9-46ab-837b-ca19838c7e29",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Solicitud_de_Paternidad_Detalle__c",
+  "id" : "95931466-9185-4109-bf64-d36f0c95b4a3",
+  "label" : "Solicitud de Paternidad Detalle",
+  "objectApiName" : "Solicitud_de_Paternidad__c",
+  "routeType" : "detail-a0D",
+  "type" : "route",
+  "urlPrefix" : "solicitud-de-paternidad"
+}

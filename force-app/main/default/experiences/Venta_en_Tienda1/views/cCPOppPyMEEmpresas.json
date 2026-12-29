@@ -1,0 +1,179 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsTwoCol84Layout",
+  "dataProviders" : [ ],
+  "id" : "6c0f4739-ab6e-4b5a-92b8-2666aebcfc9f",
+  "label" : "CCP_Opp_PyME_Empresas",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "aa2532e2-c75b-47be-b680-3ade4a658fd9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:pathAssistant",
+      "id" : "6238e504-69c3-456d-983e-76a74a54098b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "961bef8d-2879-418c-b37b-bac1e1e5ea94",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_AvanzarEtapasEBSLegados",
+      "id" : "d9a96131-3608-4c6f-b439-8159ef13c82a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "a3bf7f47-73ba-4958-aa5d-6f6b7d624f5b",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "e99770f6-f2c4-4b68-8643-f3b7749e803f",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Detalles"
+          }, {
+            "UUID" : "b95d11b8-d14e-4971-8cc4-17d91aaadd0a",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2a6cc",
+            "tabName" : "Relacionado"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "a3bf7f47-73ba-4958-aa5d-6f6b7d624f5b",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "20a89846-94e8-4ef8-9cb8-220a37fcf26f",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "e99770f6-f2c4-4b68-8643-f3b7749e803f",
+        "regionLabel" : "Detalles",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "id" : "b95d11b8-d14e-4971-8cc4-17d91aaadd0a",
+        "regionLabel" : "Relacionado",
+        "regionName" : "2a6cc",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}",
+        "width" : "MEDIUM"
+      },
+      "componentName" : "forceCommunity:relatedRecords",
+      "id" : "debfbfae-e8b1-41c0-bf39-8fdb63e102d9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b4ef23e0-146a-47b7-9ff0-e3d099f44a91",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "flowArguments" : "[{\"label\":\"IdOportunidad\",\"dataType\":\"String\",\"supportsRecordId\":true,\"value\":\"{!Record.Id}\"}]",
+        "flowName" : "Creae_Prod"
+      },
+      "componentName" : "forceCommunity:flowCommunity",
+      "id" : "3e4904d6-8601-4709-b329-31d015bd5520",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "flowArguments" : "[{\"label\":\"IdOp\",\"dataType\":\"String\",\"supportsRecordId\":true,\"value\":\"{!Record.Id}\"}]",
+        "flowName" : "Segmentaci_n_Oportunidad"
+      },
+      "componentName" : "forceCommunity:flowCommunity",
+      "id" : "12850e72-c411-4dd5-8593-c80bcd796b9f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "context" : "RECORD",
+        "recordId" : "{!recordId}",
+        "width" : "MEDIUM"
+      },
+      "componentName" : "forceCommunity:feedPublisher",
+      "id" : "b35fbb1b-dcf9-4317-8eb8-9bbefd78cb97",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "canChangeSorting" : true,
+        "defaultFilter" : "",
+        "defaultSortOrderHomeFeed" : "Relevance",
+        "defaultSortOrderTopicsFeed" : "Relevance",
+        "feedDesign" : "DEFAULT",
+        "hasFeedSearch" : true,
+        "subjectId" : "{!recordId}",
+        "type" : "Record"
+      },
+      "componentName" : "forceCommunity:forceCommunityFeed",
+      "id" : "3483d9b5-f921-4456-9b5b-fb518f178fa9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1a1c9fa3-5379-4296-8498-4bd721148ec5",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "d80028a6-464a-430f-a30c-0f00fd41de9e",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "6b4b6b37-13e8-4698-b953-9012acbf383e",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "97a93de6-dd62-4f08-a80f-c34879796682",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-006"
+}

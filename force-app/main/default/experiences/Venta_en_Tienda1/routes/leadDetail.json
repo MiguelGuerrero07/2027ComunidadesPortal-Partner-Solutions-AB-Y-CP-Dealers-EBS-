@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "cc1f79bb-c60c-45a3-a84c-a4c7fc567a14",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Lead_Detail__c",
+  "id" : "ab75a984-bc2a-47d9-9ef9-28d5332bb979",
+  "label" : "Lead Detail",
+  "routeType" : "detail-00Q",
+  "type" : "route",
+  "urlPrefix" : "lead"
+}

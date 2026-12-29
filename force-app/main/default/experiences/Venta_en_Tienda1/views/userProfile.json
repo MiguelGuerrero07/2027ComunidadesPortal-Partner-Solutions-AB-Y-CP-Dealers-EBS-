@@ -1,0 +1,75 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "b877fea3-fca5-491b-97af-26076f755c76",
+  "label" : "User Profile",
+  "regions" : [ {
+    "id" : "2b63e2f6-73f9-48f1-9abf-0aa42006c2f9",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "id" : "{!recordId}",
+        "showFullPhotoAsCircle" : true,
+        "showReputation" : false
+      },
+      "componentName" : "forceCommunity:userProfileHeader",
+      "id" : "373a0822-bc5a-434a-ae1e-7fd636b50d7f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "5f55eb19-4c1e-4a27-8844-11102c24582a",
+          "activeTab" : "tab1",
+          "tabs" : [ {
+            "UUID" : "d6a2db0e-0b61-4f7b-ac89-851f3d9b3c41",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ {
+              "attributes" : { },
+              "fqn" : "forceCommunity:userProfileDetail"
+            } ],
+            "tabKey" : "tab1",
+            "tabName" : "Detalles"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "5f55eb19-4c1e-4a27-8844-11102c24582a",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "id" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:userProfileDetail",
+          "id" : "7e4606a2-632c-48b0-aed8-22b707ae04cf",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "d6a2db0e-0b61-4f7b-ac89-851f3d9b3c41",
+        "regionLabel" : "Detalles",
+        "regionName" : "tab1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "45ad386f-882c-4be3-a2c7-091f5ef5e767",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "df47da4b-6282-4f31-8301-b7eb79539f0e",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-005"
+}

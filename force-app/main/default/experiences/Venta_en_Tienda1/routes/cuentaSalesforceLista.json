@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "45865504-7326-4045-959d-ff2ca999a7be",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Cuenta_Salesforce_Lista__c",
+  "id" : "2dcfc282-ff48-4100-a8df-abdbdb183931",
+  "label" : "Cuenta Salesforce Lista",
+  "routeType" : "list-001",
+  "type" : "route",
+  "urlPrefix" : "account"
+}

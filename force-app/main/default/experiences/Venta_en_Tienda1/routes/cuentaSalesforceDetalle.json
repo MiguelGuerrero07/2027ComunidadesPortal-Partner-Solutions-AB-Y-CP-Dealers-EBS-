@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "a41c03b8-f0bf-4993-a6f4-b7c66f736359",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Cuenta_Salesforce_Detalle__c",
+  "id" : "8b480a17-5440-4c22-8224-c2aadd761676",
+  "label" : "Cuenta Salesforce Detalle",
+  "routeType" : "detail-001",
+  "type" : "route",
+  "urlPrefix" : "account"
+}

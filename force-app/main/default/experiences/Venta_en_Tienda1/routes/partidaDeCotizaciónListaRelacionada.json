@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "46bf1f26-ca46-4422-b777-1bad2ecb4565",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "relatedlist_0QL__c",
+  "id" : "7c6c611d-091d-4ef7-9594-c4503ca1948a",
+  "label" : "Partida de cotización Lista relacionada",
+  "routeType" : "relatedlist-0QL",
+  "type" : "route",
+  "urlPrefix" : "quotelineitem"
+}

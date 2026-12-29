@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "4401e143-6282-4939-966d-88b521b4edd6",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Usuario_en_Tienda_Lista_relacionada__c",
+  "id" : "827033af-e8af-4505-988b-642e7ef64f24",
+  "label" : "Usuario en Tienda Lista relacionada",
+  "objectApiName" : "CCP_UsuariosTienda__c",
+  "routeType" : "relatedlist-a21",
+  "type" : "route",
+  "urlPrefix" : "ccp-usuariostienda"
+}

@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "09b2517c-e0aa-4fc5-b35c-a202bc95b237",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Producto_de_pedido_Detalle__c",
+  "id" : "ab87ea5f-a424-4570-94ff-d574a743f227",
+  "label" : "Producto de pedido Detalle",
+  "routeType" : "detail-802",
+  "type" : "route",
+  "urlPrefix" : "orderitem"
+}

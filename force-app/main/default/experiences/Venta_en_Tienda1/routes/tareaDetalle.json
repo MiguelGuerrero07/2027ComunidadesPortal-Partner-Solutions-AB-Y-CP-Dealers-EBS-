@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "24288ff0-df70-45d7-8d26-6f0fcb5510ac",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Tarea_Detalle__c",
+  "id" : "a80405d3-0435-484d-b733-de0502d4f282",
+  "label" : "Tarea Detalle",
+  "routeType" : "detail-00T",
+  "type" : "route",
+  "urlPrefix" : "task"
+}

@@ -1,0 +1,381 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "b30d5c97-efc5-498c-bc89-5cea310f402b",
+  "label" : "CCP_AccountSite_Posp_Completo_AdicionPre",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "PersonHomePhone",
+        "field03Name" : "PersonEmail",
+        "field04Name" : "CCP_RFC__c",
+        "field05Name" : "ShippingAddress",
+        "field06Name" : "CCP_BlackOut__pc",
+        "field07Name" : "CCP_TipoCliente__pc",
+        "field08Name" : "CCP_CustomerID__c",
+        "field09Name" : "",
+        "objectIcon" : "standard:account",
+        "objectName" : "Account",
+        "panelTitle" : "Cuenta personal"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "80c9f858-9c2d-4704-ad87-ffe17c0d4909",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_GeneradorPDF_lwc",
+      "id" : "6804563b-0bdf-4551-b295-cda87cc0d9a2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:sfManager",
+      "id" : "bbd3a0a1-59a2-47e9-a029-d0125c6c6d10",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "49fcebd1-b657-451b-9718-883e5358cb58",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:CCP_ValBuroCredito_lpc",
+      "id" : "4976f2d6-9337-44e3-86c8-1a7aad07a6aa",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "actionName" : "CCP_Enrollment",
+        "buttonLabel" : "Enrolamiento",
+        "objectName" : "Account",
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ersQuickActionButton",
+      "id" : "abdc509d-d331-4f3a-9ff1-b05f3d1c3299",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "field01Name" : "CCP_TipoDeFacturacion__c",
+        "objectIcon" : "standard:account",
+        "objectName" : "Account",
+        "panelTitle" : "Tipo de cliente"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "99ff5f49-9950-4b04-897e-3fbf69d4bd3e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_creditScore_lwc",
+      "id" : "0b10fdb3-2045-4a4d-bfc2-ec6ec7dca602",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "flowArguments" : "[{\"label\":\"ccp_NombreObjeto\",\"dataType\":\"String\",\"supportsRecordId\":true,\"value\":\"PersonAccount\"},{\"label\":\"recordId\",\"dataType\":\"String\",\"supportsRecordId\":true,\"value\":\"{!Record.Id}\"}]",
+        "flowName" : "CCP_SegmentacionClientesPospago"
+      },
+      "componentName" : "forceCommunity:flowCommunity",
+      "id" : "a5ed1ca8-0e12-409b-bb36-fba588ebe14c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_CuentaCliente_lwc",
+      "id" : "6063885d-3ae4-4d75-adca-ecd63ed579f9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "flowArguments" : "[{\"label\":\"recordId\",\"dataType\":\"String\",\"supportsRecordId\":true,\"value\":\"{!Record.Id}\"}]",
+        "flowName" : "CCP_RespuestaCreditCheck"
+      },
+      "componentName" : "forceCommunity:flowCommunity",
+      "id" : "373e7603-f3ba-4fe7-8fba-2808a2c83d4b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_K2ViewCustomer360View1Hidden_lwc",
+      "id" : "c71486bf-0c37-4649-8a78-121373277a68",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "eeeb4a99-8c1e-4919-8484-98d5f69288e7",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "0ec3cc41-94d1-40f6-8ceb-6af79ea67649",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "8e514296-8f01-4f54-880c-a9dec1fcc669",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Oportunidades"
+          }, {
+            "UUID" : "5842ea0e-302b-46c1-b3e6-d6fa060fb097",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "f7177",
+            "tabName" : "Detalles"
+          }, {
+            "UUID" : "9d7f2896-c4de-48e6-a125-8f738c7473eb",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "a13c5",
+            "tabName" : "Interacciones"
+          }, {
+            "UUID" : "83676d6c-5d40-48dc-88cf-1330a607d947",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "3",
+            "tabName" : "Pedidos"
+          }, {
+            "UUID" : "255beca7-eff0-46fd-a6e2-de43187ecd57",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "9fbe4",
+            "tabName" : "Casos"
+          }, {
+            "UUID" : "d6e8737c-c5b3-428d-a3c4-5107a7aecbb8",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "4e637",
+            "tabName" : "Actividad"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "0ec3cc41-94d1-40f6-8ceb-6af79ea67649",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "defaultNumberofRecordsToDisplay" : 4,
+            "displayType" : "List",
+            "hideOnNoRecord" : false,
+            "iconName" : "standard:opportunity",
+            "layoutType" : "1 Column",
+            "maxNumberofRecordsToDisplay" : 50,
+            "objectAPIName" : "Opportunity",
+            "parentField" : "AccountId",
+            "parentObjectIdField" : "Id",
+            "relatedListName" : "CCP_OportunidadesPospago",
+            "showHeader" : true,
+            "showMenuAction" : false,
+            "showRefreshButton" : true,
+            "sort" : "CreatedDate DESC",
+            "title" : "Oportunidades"
+          },
+          "componentName" : "CMTD:EnhancedRelatedList",
+          "id" : "cb885910-0dd0-469a-bfaf-670355622aa0",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "8e514296-8f01-4f54-880c-a9dec1fcc669",
+        "regionLabel" : "Oportunidades",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "46fa3195-b3f0-470d-b593-cfe8229ae789",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "5842ea0e-302b-46c1-b3e6-d6fa060fb097",
+        "regionLabel" : "Detalles",
+        "regionName" : "f7177",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_InteractionsList_lwc",
+          "id" : "0d089e91-a14e-4c20-b305-8a73a93eede1",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "canChangeSorting" : true,
+            "defaultFilter" : "",
+            "defaultSortOrderHomeFeed" : "Relevance",
+            "defaultSortOrderTopicsFeed" : "Relevance",
+            "feedDesign" : "DEFAULT",
+            "hasFeedSearch" : true,
+            "subjectId" : "{!recordId}",
+            "type" : "Record"
+          },
+          "componentName" : "forceCommunity:forceCommunityFeed",
+          "id" : "a455968c-0012-44ea-a472-a97a54ea3570",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "9d7f2896-c4de-48e6-a125-8f738c7473eb",
+        "regionLabel" : "Interacciones",
+        "regionName" : "a13c5",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_OrdersList_lwc",
+          "id" : "87356b26-f92c-4c0e-a56e-c8379b03af79",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "relatedListApiName" : "Orders",
+            "relatedListComponentOverride" : "ADVGRID",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:responsiveRelatedListSingle",
+          "id" : "f0a952aa-0de3-482e-a7ef-75a8fa508d2b",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "83676d6c-5d40-48dc-88cf-1330a607d947",
+        "regionLabel" : "Pedidos",
+        "regionName" : "3",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_ListasCasos_lwc",
+          "id" : "5e76a25b-c91b-414e-8d87-26b758a19de3",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "255beca7-eff0-46fd-a6e2-de43187ecd57",
+        "regionLabel" : "Casos",
+        "regionName" : "9fbe4",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:activityPanel",
+          "id" : "61a709b4-e589-41ee-a62b-50e1c1964f85",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "d6e8737c-c5b3-428d-a3c4-5107a7aecbb8",
+        "regionLabel" : "Actividad",
+        "regionName" : "4e637",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d3a7a621-b559-4db1-a0ee-4b233da92456",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_ActivosCliente_lwc",
+      "id" : "089ab6d7-f7df-4ba4-92b4-c8cc1561635f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_DocumentosCliente_lwc",
+      "id" : "9b3262e7-566c-4d92-a7e1-e79d2557e3fa",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_invoiceService_lwc",
+      "id" : "89130089-0163-4787-9169-2a86cc4044be",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6434b7c8-0aa6-4434-8c5c-50a6e9879c85",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "98ad19ad-6da8-4cdc-bbe4-19448bd7703b",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "e09bbeec-7ea9-44c7-9144-d7a576b936e6",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c9cef3be-4007-4ad1-8cb3-2e3233e1cd3e",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-001"
+}

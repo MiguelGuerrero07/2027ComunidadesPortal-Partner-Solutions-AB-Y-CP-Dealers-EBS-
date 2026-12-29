@@ -1,0 +1,360 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "fc1aaa2c-75e4-4cc8-99b4-c5d6b4bb12f7",
+  "label" : "CCP_AssetSite_Pospago_PPA",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "CCP_FechaActivacion__c",
+        "field03Name" : "Status",
+        "field04Name" : "CCP_NombrePlan__c",
+        "field05Name" : "CCP_TIpoSIM__c",
+        "field06Name" : "CCP_Equipo__c",
+        "objectIcon" : "standard:asset_object",
+        "objectName" : "Asset",
+        "panelTitle" : "Activo"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "1a7eb8ee-d42e-4887-adfa-ff7f50879844",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "field01Name" : "CCP_Bandera_PPA__c",
+        "field02Name" : "CCP_FechaInicioPlan__c",
+        "field03Name" : "CCP_FechaFinPlan__c",
+        "field04Name" : "CCP_Meses_Totales_PPA__c",
+        "field05Name" : "CCP_Meses_Gratis_PPA__c",
+        "field06Name" : "CCP_Meses_Restantes__c",
+        "field07Name" : "CCP_Meses_Transcurridos__c",
+        "field08Name" : "",
+        "field09Name" : "",
+        "field10Name" : "",
+        "objectIcon" : "",
+        "objectName" : "Asset",
+        "panelTitle" : "Información PPA"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "9709386a-86a7-45fc-9787-67a54e93d373",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "704d55ae-d76d-4475-bba2-ebff69b46f1e",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "flowArguments" : "[{\"label\":\"recordId\",\"dataType\":\"String\",\"supportsRecordId\":true,\"value\":\"{!Record.Id}\"}]",
+        "flowName" : "CCP_DetalleCliente"
+      },
+      "componentName" : "forceCommunity:flowCommunity",
+      "id" : "3517d1bf-501a-417a-b20d-ec7fa03ad8a0",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "c:ccp_Promos_lwc",
+      "id" : "25e3d36f-f966-4552-aebc-215ed231e975",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "field01Name" : "CCP_BSPConsumo__c",
+        "field02Name" : "CCP_BSPLimite__c",
+        "objectIcon" : "standard:asset_object",
+        "objectName" : "Asset",
+        "panelTitle" : "BSP"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "b802b85c-e8db-4e9d-a2e6-190eb868fb46",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "field01Name" : "CCP_Bandera_PPA__c",
+        "field02Name" : "CCP_FechaInicioPlan__c",
+        "field03Name" : "CCP_FechaFinPlan__c",
+        "field04Name" : "CCP_Meses_Totales_PPA__c",
+        "field05Name" : "CCP_Meses_Gratis_PPA__c",
+        "field06Name" : "CCP_Meses_Restantes__c",
+        "field07Name" : "CCP_Meses_Transcurridos__c",
+        "objectName" : "Asset",
+        "panelTitle" : "Información PPA"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "eb77dd14-136e-4301-9593-c138ce65b6f2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "875b5cf1-ae0d-4219-a929-a98da698c007",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "170565ac-85e4-41b2-ad0b-011572a81d35",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "28e478ab-f947-4e34-981c-ef0da2e7891e",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Detalles"
+          }, {
+            "UUID" : "da04a436-41a6-463d-b4c4-febfe1a0151f",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Consumo de Contenido"
+          }, {
+            "UUID" : "55b23ebb-b4db-4cd0-97db-36f4e878d2f9",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "3",
+            "tabName" : "Historial de recargas"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "170565ac-85e4-41b2-ad0b-011572a81d35",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "d86e51ec-ee2d-4e6a-85a7-09c12b39485a",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "28e478ab-f947-4e34-981c-ef0da2e7891e",
+        "regionLabel" : "Detalles",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_ShoppingConsumptionAndSMS_lwc",
+          "id" : "6981491a-afe8-4336-acaa-400ce0ae741d",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "da04a436-41a6-463d-b4c4-febfe1a0151f",
+        "regionLabel" : "Consumo de Contenido",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "c:ccp_HistoryRecharges_lwc",
+          "id" : "3eafc206-7f36-4aac-9de8-ade1a6e44796",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "55b23ebb-b4db-4cd0-97db-36f4e878d2f9",
+        "regionLabel" : "Historial de recargas",
+        "regionName" : "3",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "95665525-67d4-4b4f-95de-7a6e6e35e52f",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "0ec8cf3a-697f-4c9a-bb53-c44a08a10c38",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Consumo de Minutos"
+          }, {
+            "UUID" : "1875bfec-672c-4389-a640-47bcb00c24ee",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Consumo de Datos"
+          }, {
+            "UUID" : "4a5152fd-a7ce-488b-95a4-3edbbe0cb48d",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "3",
+            "tabName" : "Consumo de Mensajes"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "95665525-67d4-4b4f-95de-7a6e6e35e52f",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_ConsumoMinutos_lwc",
+          "id" : "8ec9ee18-238c-4549-823b-8bc08701d10d",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "0ec8cf3a-697f-4c9a-bb53-c44a08a10c38",
+        "regionLabel" : "Consumo de Minutos",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_UsoDatos_lwc",
+          "id" : "4948cba1-a85a-4c0b-80de-0b56113a927a",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "1875bfec-672c-4389-a640-47bcb00c24ee",
+        "regionLabel" : "Consumo de Datos",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_UsoMensajes_lwc",
+          "id" : "3a24a946-7d7d-486d-a751-45064d3e7317",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "4a5152fd-a7ce-488b-95a4-3edbbe0cb48d",
+        "regionLabel" : "Consumo de Mensajes",
+        "regionName" : "3",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "079336ed-0784-45c9-ac72-319a8235d4e5",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "321a18bf-5be8-4dbf-8ab7-5401399d3be6",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "AddOns"
+          }, {
+            "UUID" : "bd29a72a-8c7f-45bb-bf96-16ce50a39939",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Accesorios"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "079336ed-0784-45c9-ac72-319a8235d4e5",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_AddOns_lwc",
+          "id" : "1fc1b34b-4efa-4d43-b373-4ff5923b68da",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "321a18bf-5be8-4dbf-8ab7-5401399d3be6",
+        "regionLabel" : "AddOns",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : { },
+          "componentName" : "c:ccp_Accesorios_lwc",
+          "id" : "01cafe7f-e19d-4b12-94f9-069dcd583013",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "bd29a72a-8c7f-45bb-bf96-16ce50a39939",
+        "regionLabel" : "Accesorios",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "4f1e2c4c-2342-426f-a799-875d9dfa8f4b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:ccp_K2ViewSubscriptionLine1Hidden_lwc",
+      "id" : "4aa20f81-34e0-442d-a324-c51244aa8efd",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_ConsumoDatos_lwc",
+      "id" : "5d114c7b-890b-4ecf-aa82-e5f743f5910e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c230392c-e9aa-4dc8-a0c5-a01e447cbaad",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "7e132e80-13af-4e14-ab30-708d8a850a4e",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "d5488fdc-4fb9-493e-9176-97a59420b6d4",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6ca393f1-6fa8-4f3b-b11e-627bac1c5038",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-02i"
+}

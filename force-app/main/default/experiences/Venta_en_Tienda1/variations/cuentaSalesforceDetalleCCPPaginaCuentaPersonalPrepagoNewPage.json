@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "d42260b8-3d3c-4db8-9542-29f6ef739502",
+    "propertyOverrides" : {
+      "activeViewId" : "8782aa20-f747-4ccc-9f03-7b33c02dddae"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_CCP_PaginaCuentaPersonalPrepagoNew_Page",
+  "id" : "87cf9b66-2eb7-45cf-b3a4-0b29b3674829",
+  "type" : "experienceVariation"
+}

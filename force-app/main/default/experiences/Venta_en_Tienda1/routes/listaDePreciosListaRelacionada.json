@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "5f1fc0b9-7f41-4c88-bda8-289fb421408f",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Lista_de_precios_Lista_relacionada__c",
+  "id" : "b9258d65-5ba3-467d-9ca3-47c98519f6ba",
+  "label" : "Lista de precios Lista relacionada",
+  "routeType" : "relatedlist-01s",
+  "type" : "route",
+  "urlPrefix" : "pricebook2"
+}

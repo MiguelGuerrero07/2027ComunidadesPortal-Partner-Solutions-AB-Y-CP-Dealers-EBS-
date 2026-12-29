@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "a5a261cd-1f63-46e8-8393-63fac82475f6",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Prepagoventanva__c",
+  "id" : "80e01d21-033a-4d4e-821c-429aa682828e",
+  "label" : "Prepagoventanva",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-prepagoventanva",
+  "type" : "route",
+  "urlPrefix" : "prepagoventanva"
+}

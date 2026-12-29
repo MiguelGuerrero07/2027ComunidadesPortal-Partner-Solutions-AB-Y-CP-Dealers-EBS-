@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "4778f0c5-966f-4484-9e94-952277ee45c8",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Tienda_Detalle__c",
+  "id" : "4bc87d89-e9a9-46fc-b8ba-25d992fbc033",
+  "label" : "Tienda Detalle",
+  "objectApiName" : "CCP_Tienda__c",
+  "routeType" : "detail-a20",
+  "type" : "route",
+  "urlPrefix" : "ccp-tienda"
+}

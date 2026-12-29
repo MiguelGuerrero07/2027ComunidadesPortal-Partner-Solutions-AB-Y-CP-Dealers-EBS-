@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "79852d92-352d-4c1a-a560-d64206d4453a",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Producto_Lista_relacionada__c",
+  "id" : "03329e86-3e19-41c2-bef8-d229e6558920",
+  "label" : "Producto Lista relacionada",
+  "routeType" : "relatedlist-01t",
+  "type" : "route",
+  "urlPrefix" : "product"
+}

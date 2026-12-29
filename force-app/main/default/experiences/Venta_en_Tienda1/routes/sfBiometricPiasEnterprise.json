@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "5b7ae21c-edcd-4519-a5ab-672fc5e11404",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "SfBiometricPiasEnterprise__c",
+  "id" : "a7a204f3-2941-487d-856c-484b43d66662",
+  "label" : "SfBiometricPiasEnterprise",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-sfbiometricpiasenterprise",
+  "type" : "route",
+  "urlPrefix" : "sfbiometricpiasenterprise"
+}

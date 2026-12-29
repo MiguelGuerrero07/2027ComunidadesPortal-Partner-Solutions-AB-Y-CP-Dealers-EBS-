@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "0311a8f1-07c3-48f3-88bb-1c048ec3d388",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Producto_Lista__c",
+  "id" : "a4e2c8ae-2a43-4b6c-b753-064b688bd7cf",
+  "label" : "Producto Lista",
+  "routeType" : "list-01t",
+  "type" : "route",
+  "urlPrefix" : "product"
+}

@@ -1,0 +1,78 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:dynamicLayout",
+  "dataProviders" : [ ],
+  "id" : "bf74c908-9e93-488c-b15b-8ec6175f1a9c",
+  "label" : "Nueva Venta Simple Empresarial",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "background" : "background: rgba(0,0,0,0)",
+        "backgroundOverlay" : "rgba(0,0,0,0.5)",
+        "contentAreaWidth" : 100,
+        "sectionConfig" : {
+          "UUID" : "91fe40f6-d212-4ea8-8656-f87027781a5d",
+          "columns" : [ {
+            "UUID" : "f9278984-85de-45f2-87a9-3968a6a2b223",
+            "columnKey" : "1",
+            "columnName" : "Column 1",
+            "columnWidth" : "12",
+            "seedComponents" : [ ]
+          } ]
+        },
+        "sectionHeight" : 300
+      },
+      "componentName" : "forceCommunity:section",
+      "id" : "91fe40f6-d212-4ea8-8656-f87027781a5d",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "mascot" : "cloudy2.png",
+            "textTip" : "¡Vamos adelante con tu Nueva venta PIAs Empresarial!"
+          },
+          "componentName" : "c:ccp_MascotWithTip_lwc",
+          "id" : "5b2f0c98-6d22-41c9-a65a-f9280e2fc43c",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : { },
+          "componentName" : "c:sfEnterprisePiaAccount",
+          "id" : "15736b28-51fb-4cfc-8f8e-368e27fff909",
+          "renderPriority" : "NEUTRAL",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "f9278984-85de-45f2-87a9-3968a6a2b223",
+        "regionLabel" : "Column 1",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "31578d6b-d622-4b87-996b-017e0871df99",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Nueva Venta Simple Empresarial"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "bb0921ed-a4cc-4f4c-b06d-bc3b4a197add",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "d81a991f-9076-4cb3-b6d3-f3588576b58d",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-sf-enterprise-pia-new-sale"
+}

@@ -1,0 +1,76 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "927538f4-2090-413e-8eaf-78c2ee7d4df2",
+  "label" : "CCP_AccountSite_Posp_PaginaError",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "",
+        "field03Name" : "",
+        "field04Name" : "",
+        "field05Name" : "",
+        "field06Name" : "",
+        "field07Name" : "",
+        "field08Name" : "",
+        "objectIcon" : "standard:account",
+        "objectName" : "Account",
+        "panelTitle" : "Cuenta personal"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "320234cd-927e-4863-b29a-289340ba89f0",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "4ff6d732-02b5-456f-9b79-178d90639c31",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "f5455689-c179-41f9-a75c-b1cf7f620323",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "richTextValue" : "<p style=\"text-align: center;\"><strong style=\"font-size: 18px;\">El cliente no se generó de forma correcta</strong></p>"
+      },
+      "componentName" : "forceCommunity:richTextInline",
+      "id" : "10cd590f-a27b-42cd-95f3-003d423a10dd",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "99aba6c6-2f6b-45e5-9e52-83adfacb98fb",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "7b00a492-d6f1-45c0-9b93-a175db2b160a",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "e682df24-dfa9-45a7-a8ed-1b32e41058c7",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "d0b4b189-694b-458f-b4d0-49778ec14f80",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2bb0ccb5-43a5-4fc0-9254-78b5995f6925",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-001"
+}

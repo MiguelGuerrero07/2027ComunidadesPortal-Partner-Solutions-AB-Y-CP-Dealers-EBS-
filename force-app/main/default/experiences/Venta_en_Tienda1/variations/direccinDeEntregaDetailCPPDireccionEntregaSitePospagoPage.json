@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "4a87ce33-7168-4fc6-a1fd-a7e1d8cc806c",
+    "propertyOverrides" : {
+      "activeViewId" : "11fc5ddd-5094-42d6-ab22-8b5f66ee4f1d"
+    },
+    "targetId" : "4bfeecd3-8e85-48af-8742-5c0f8307fa5c",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Direccin_de_Entrega_Detail_CPP_DireccionEntregaSite_Pospago_Page",
+  "id" : "6089df11-fecb-4d1e-bceb-9a5ef4aed06a",
+  "type" : "experienceVariation"
+}

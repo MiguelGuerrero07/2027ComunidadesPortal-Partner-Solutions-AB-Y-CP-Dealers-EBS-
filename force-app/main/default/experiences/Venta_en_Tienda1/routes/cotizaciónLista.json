@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "240f465e-97bf-4b86-b36a-341f695774e9",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "list_0Q0__c",
+  "id" : "f3b095f0-68df-4506-aa11-ad5b911962f2",
+  "label" : "Cotización Lista",
+  "routeType" : "list-0Q0",
+  "type" : "route",
+  "urlPrefix" : "quote"
+}

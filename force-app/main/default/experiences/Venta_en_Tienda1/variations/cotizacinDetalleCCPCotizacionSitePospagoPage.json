@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "51335805-f50d-4ec9-9bd1-c7dd0ad65db7",
+    "propertyOverrides" : {
+      "activeViewId" : "0ea5585c-21de-4f83-b1aa-f5e0f1f4529e"
+    },
+    "targetId" : "9efe0c80-457b-49c3-b903-e6f8b2e46fda",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cotizacin_Detalle_CCP_CotizacionSite_Pospago_Page",
+  "id" : "25eba811-1a3d-473c-b719-a2c0eaa75057",
+  "type" : "experienceVariation"
+}

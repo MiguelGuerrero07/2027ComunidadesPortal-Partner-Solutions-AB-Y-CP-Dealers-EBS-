@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "bf74c908-9e93-488c-b15b-8ec6175f1a9c",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "SfEnterprisePiaNewSale__c",
+  "id" : "88e0a4b0-83c5-40bd-b07b-571173540b67",
+  "label" : "Nueva Venta Simple Empresarial",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-sf-enterprise-pia-new-sale",
+  "type" : "route",
+  "urlPrefix" : "SfEnterprisePiaNewSale"
+}

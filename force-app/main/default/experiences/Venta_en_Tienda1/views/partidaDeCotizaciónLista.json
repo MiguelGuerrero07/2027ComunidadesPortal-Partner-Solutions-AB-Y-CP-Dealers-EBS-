@@ -1,0 +1,23 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "ac731521-a901-490e-b89e-6b8f633bde09",
+  "label" : "Partida de cotización Lista",
+  "regions" : [ {
+    "id" : "a0c7b62b-f326-4b82-bb8b-c19f120e04bd",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "c6221334-76eb-4d46-a0e3-8b07ff4b0a92",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "1536046b-c2f8-42a8-b14d-eef4e0bbd53d",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-0QL"
+}

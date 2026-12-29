@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "d1694cf1-893c-4769-9dbe-fb245ab880e4",
+    "propertyOverrides" : {
+      "activeViewId" : "10868682-219f-46be-8fef-aab434f89cf4"
+    },
+    "targetId" : "9e736917-d7d2-469d-a8b5-ed9a6a55e3ed",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Oportunidad_Detalle_CCP_PaginaOppPrepago_Page",
+  "id" : "7e4b9c92-6bae-4fb0-96c5-2f23b1812301",
+  "type" : "experienceVariation"
+}

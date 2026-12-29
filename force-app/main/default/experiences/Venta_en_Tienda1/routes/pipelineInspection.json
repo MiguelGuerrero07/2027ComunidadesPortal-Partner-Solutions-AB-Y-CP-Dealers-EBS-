@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "9be5c89f-578f-4aeb-a98c-1779e83e8bfb",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Pipeline_Inspection",
+  "id" : "6a5f6ca2-d3fe-48c7-a0e4-9c898a8b900c",
+  "label" : "Pipeline Inspection",
+  "routeType" : "pipeline-inspection",
+  "type" : "route",
+  "urlPrefix" : "pipeline-inspection"
+}

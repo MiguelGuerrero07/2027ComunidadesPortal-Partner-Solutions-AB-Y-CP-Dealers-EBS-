@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "9834729e-6eef-402c-82c7-0a46895f7fbe",
+  "appPageId" : "530c32e8-b41c-4e03-bd77-98df466ff989",
+  "configurationTags" : [ ],
+  "devName" : "Login",
+  "id" : "6325119d-559e-4555-8bef-0cf184baddbc",
+  "label" : "Login",
+  "routeType" : "login-home",
+  "type" : "route",
+  "urlPrefix" : ""
+}

@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "34a8ea20-7e5a-4bba-b67e-5c3006e98169",
+  "label" : "Oportunidad Lista relacionada",
+  "regions" : [ {
+    "id" : "d111d889-9045-4e3b-b0e2-66a75b1da3c0",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "c7b5c68a-7290-43ee-86c6-baf9304e65f2",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "4f6338a1-6107-4d9c-9426-60848e8c9a51",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "37b3084e-8fca-4654-bfb5-d67323804f9b",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-006"
+}

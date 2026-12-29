@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "799ac39d-bbb4-4384-a2d8-54b2999f0a8a",
+  "label" : "Cuenta Cliente Related List",
+  "regions" : [ {
+    "id" : "ca28badb-ca30-4f05-a84d-8254b84fcbd4",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "0ff89cb4-d4da-4446-8815-a42e2ba0be70",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1913765e-0be9-43e2-b267-3461861b2382",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "61de20a3-26df-4aa9-8dd3-4025f79be8b3",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a0e"
+}

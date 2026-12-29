@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "46bf1f26-ca46-4422-b777-1bad2ecb4565",
+  "label" : "Partida de cotización Lista relacionada",
+  "regions" : [ {
+    "id" : "739ce9f1-f943-42a3-af91-a6b9de6c8950",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "37e21fbe-49d1-4650-84ca-707b4bd901c8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b280808e-95db-4fc5-8f49-a081bbd9b6f7",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "6e11389b-8809-46d4-b349-b67b3209d075",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-0QL"
+}

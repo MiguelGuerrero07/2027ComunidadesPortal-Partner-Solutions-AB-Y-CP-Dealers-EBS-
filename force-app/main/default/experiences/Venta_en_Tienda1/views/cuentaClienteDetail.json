@@ -1,0 +1,144 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsTwoCol84Layout",
+  "dataProviders" : [ ],
+  "id" : "686e65c4-5ee2-4abd-9e81-7c89543fe598",
+  "label" : "Cuenta Cliente Detail",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "No_Cuenta__c",
+        "field03Name" : "CCP_IdCuenta__c",
+        "field04Name" : "CCP_RFC__c",
+        "field05Name" : "CCP_Saldo__c",
+        "field06Name" : "CCP_SaldoPendiente__c",
+        "field07Name" : "Estatus_de_la_cuenta__c",
+        "objectIcon" : "custom:custom40",
+        "objectName" : "Cuenta_Cliente__c",
+        "panelTitle" : "Cuenta Cliente"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "a2b8c04d-9679-436f-96d3-12a5146e7525",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0a287e27-e750-43d7-8aa0-93758d16bd96",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "e3bf354e-6af9-4eeb-ae8f-706fa270afc7",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "b7b1510b-c0a9-48dd-ad26-8ec401efee95",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Detalles"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "e3bf354e-6af9-4eeb-ae8f-706fa270afc7",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "fc60cace-44d9-4eb4-a764-2b5b9d44fbd6",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "b7b1510b-c0a9-48dd-ad26-8ec401efee95",
+        "regionLabel" : "Detalles",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "819242a5-ee50-409b-97df-463603ead93b",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "relatedListApiName" : "Activos__r",
+        "relatedListComponentOverride" : "NONE",
+        "width" : "SMALL"
+      },
+      "componentName" : "forceCommunity:responsiveRelatedListSingle",
+      "id" : "3c76a19e-b066-419b-b1f1-707cfc6b4132",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "defaultNumberofRecordsToDisplay" : 4,
+        "displayType" : "Tile 1",
+        "hideOnNoRecord" : false,
+        "iconName" : "standard:case",
+        "layoutType" : "1 Column",
+        "maxNumberofRecordsToDisplay" : 50,
+        "objectAPIName" : "CCP_Direccionesentrega__c",
+        "parentField" : "CCP_CuentaCliente__c",
+        "parentObjectIdField" : "Id",
+        "relatedListName" : "DireccionPospago",
+        "showHeader" : true,
+        "showMenuAction" : false,
+        "showRefreshButton" : true,
+        "sort" : "CreatedDate DESC",
+        "title" : "Direcciones"
+      },
+      "componentName" : "CMTD:EnhancedRelatedList",
+      "id" : "4c54fbe8-0f0a-4b05-b93e-03761199062a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "relatedListApiName" : "Contactos__r",
+        "relatedListComponentOverride" : "GRID",
+        "width" : "MEDIUM"
+      },
+      "componentName" : "forceCommunity:responsiveRelatedListSingle",
+      "id" : "8a6a9e13-5eef-439c-b1dd-7f7a144770a8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "88c5636e-e696-4595-ad62-27983c77bbd5",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "0a4c6fcb-d02d-4d1a-b996-2e6e512ea417",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "cd4609c8-72c0-47e2-89f4-f9b3841c6809",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8a097d0d-1470-4197-ae0d-8ee0ee84831e",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-a0e"
+}

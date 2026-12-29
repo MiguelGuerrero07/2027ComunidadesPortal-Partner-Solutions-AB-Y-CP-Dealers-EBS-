@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "9dd13a36-627f-49b1-9068-ff0402713e70",
+    "propertyOverrides" : {
+      "isVisible" : true
+    },
+    "targetId" : "99cfa0dd-9e79-4d67-9670-cefc4e6db0c4",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "CCP_PaginaActivoPrepago_ccp_BotoneraAccionesAssetComunidad_lcp_Component",
+  "id" : "bdd85011-006d-49c0-a378-7a5f7779b004",
+  "type" : "experienceVariation"
+}

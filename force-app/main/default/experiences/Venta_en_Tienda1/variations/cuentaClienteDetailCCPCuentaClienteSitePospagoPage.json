@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "c098f2a9-5747-459f-9559-bfa25bc95ae9",
+    "propertyOverrides" : {
+      "activeViewId" : "990168af-f0ec-417b-9d8b-f7e819d34465"
+    },
+    "targetId" : "f9fecc70-44c5-418d-a73b-7dbb5718de4b",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Cliente_Detail_CCP_CuentaClienteSite_Pospago_Page",
+  "id" : "4be56002-8314-4ad8-9a77-d9ecf55f72c4",
+  "type" : "experienceVariation"
+}

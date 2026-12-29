@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "744be74e-7aec-42b6-8ef3-a6dd22ca8a10",
+    "propertyOverrides" : {
+      "activeViewId" : "afef3f19-a84b-408a-9960-68e53322bf0d"
+    },
+    "targetId" : "9efe0c80-457b-49c3-b903-e6f8b2e46fda",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cotizacin_Detalle_CCP_PaginaCotizacionPrepago_Page",
+  "id" : "8ab563e6-75c8-4bd0-b404-a24f78945f3a",
+  "type" : "experienceVariation"
+}

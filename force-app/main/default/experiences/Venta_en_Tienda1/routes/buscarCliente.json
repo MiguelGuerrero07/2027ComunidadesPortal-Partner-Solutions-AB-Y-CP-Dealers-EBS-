@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "95e8e20d-8d8b-4cd7-8a02-bb9ee5e64a3d",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Buscar_cliente__c",
+  "id" : "05d3af2d-7db3-4fdf-89e1-924d861b0c00",
+  "label" : "Buscar cliente",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-buscar-cliente",
+  "type" : "route",
+  "urlPrefix" : "buscar-cliente"
+}

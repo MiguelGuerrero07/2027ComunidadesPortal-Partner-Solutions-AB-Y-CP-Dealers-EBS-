@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "414b1375-1bfc-4d37-8fe3-b2e2223d6816",
+    "propertyOverrides" : {
+      "activeViewId" : "69956a48-e61b-4f3b-9a15-2017d07224eb"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_CCP_AccountSite_Renovacion_Page",
+  "id" : "709bbb25-c06e-4629-9a5d-e4da3c182da2",
+  "type" : "experienceVariation"
+}

@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "508ccbb2-109c-4d9d-8a95-a6f487b2a067",
+  "label" : "Dirección de Entrega Related List",
+  "regions" : [ {
+    "id" : "7427ee8f-e304-4dea-bff9-afe636879b0c",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "02d85381-7b98-482b-99a5-052154f71abe",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a85bdec7-5918-481a-a8ee-b645cc1dc27c",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "4e95ed46-088c-45fb-93df-a6cdf8da2a24",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a22"
+}

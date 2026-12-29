@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "09773875-a1a4-4247-b284-c6bc7fcea9d8",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Tablero_Related_List",
+  "id" : "522aafe2-ac07-433e-a1d4-d1579c34d28c",
+  "label" : "Tablero Related List",
+  "routeType" : "relatedlist-01Z",
+  "type" : "route",
+  "urlPrefix" : "dashboard"
+}

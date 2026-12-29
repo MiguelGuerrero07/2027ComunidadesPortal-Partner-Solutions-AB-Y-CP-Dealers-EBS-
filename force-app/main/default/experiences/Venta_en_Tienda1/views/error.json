@@ -1,0 +1,49 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "383bd132-da81-47b1-9a85-b1609cd4601e",
+  "label" : "Error",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "fiesta1.png",
+        "textTip" : "¡Parece que no hay nada por aquí!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "4648707d-445f-4c10-afe4-cd12cd49cdc8",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "3650f97d-3f6c-4639-bd27-2e64851a3623",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "876144c2-3806-48d9-a7b8-90fb42210548",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "f303e3e8-c4ac-49db-8d48-a32db7989df0",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Error"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "91627f12-91b1-4734-8a4e-72891035295c",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "16e10d31-c712-4825-bfb1-311151497157",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "error"
+}

@@ -1,0 +1,86 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "2492b24b-5fb7-40a8-860a-973c5394f98b",
+  "label" : "Producto de oportunidad Detalle",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "b4f936e6-85f5-409b-8017-2baac85d3660",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "81f23c1b-4bf4-46f0-834d-0e586b9f5d63",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "468617b9-0e68-4920-a808-f8a549719927",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "87d03fcb-88a7-435e-b151-f2a35f79f008",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Detalles"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "468617b9-0e68-4920-a808-f8a549719927",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "b264c3f2-2a3a-40ea-a83a-a37098686f8e",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "87d03fcb-88a7-435e-b151-f2a35f79f008",
+        "regionLabel" : "Detalles",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "df69eecb-e519-4cf7-9608-02692b315a96",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "4a6afc12-9d4d-4e40-90bf-a325628577dd",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "97645091-7083-4635-96bd-ea6678a0ebf6",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "60de2476-f478-4ea8-b21e-2194204a4c80",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-00k"
+}

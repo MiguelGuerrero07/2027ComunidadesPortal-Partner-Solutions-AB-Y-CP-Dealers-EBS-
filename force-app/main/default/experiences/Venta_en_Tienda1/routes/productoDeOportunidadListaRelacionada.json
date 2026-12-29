@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "8a64f94c-9214-44c1-8838-387d4909264b",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Producto_de_oportunidad_Lista_relacionad__c",
+  "id" : "b273f460-6664-46ce-8d6d-3596383072b3",
+  "label" : "Producto de oportunidad Lista relacionada",
+  "routeType" : "relatedlist-00k",
+  "type" : "route",
+  "urlPrefix" : "opportunitylineitem"
+}

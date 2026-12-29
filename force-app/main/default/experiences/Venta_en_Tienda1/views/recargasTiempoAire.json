@@ -1,0 +1,56 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "3914948b-54f2-4478-a028-3e5ff8c53db1",
+  "label" : "Recargas Tiempo Aire",
+  "regions" : [ {
+    "id" : "e72b3789-c0fa-4935-a303-3032fdfa1a13",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "1c85eaa1-9371-41a9-8c96-96edc6233083",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "isComm" : true
+      },
+      "componentName" : "c:ccp_QuickActionTiempoAire_lcp",
+      "id" : "18b386a1-d10d-48df-a673-bdb5797e419a",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "58c044a3-ddeb-47c6-8fd9-d5cfce921038",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "396f1cb8-a49d-4e12-ba03-6072cfd71322",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "0639633c-3b5f-4605-88cb-adacda1fba6d",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "Recargas Tiempo Aire"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "d9d5a31b-0f97-4c42-8a55-3ca3c2746f23",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "4c1d8ea8-e16f-4465-afb4-d77209afeaa3",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-recargas-tiempo-aire"
+}

@@ -1,0 +1,33 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "9be5c89f-578f-4aeb-a98c-1779e83e8bfb",
+  "label" : "Pipeline Inspection",
+  "regions" : [ {
+    "id" : "5df3d04e-f8eb-40fb-838d-dc4fd5f3b7d8",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "objectApiName" : "Opportunity"
+      },
+      "componentName" : "runtime_pipeline_inspector:pipelineInspectorHomeExperienceContainer",
+      "id" : "5040b4d3-67f6-45bd-9787-6ad59885c83b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "59f42814-436c-465f-a4aa-374b94d0c4d6",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "c82800fd-4a40-4a9c-a4aa-b9338dd4f238",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "pipeline-inspection"
+}

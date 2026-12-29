@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "ee101d0e-4421-47cb-b562-31759187c266",
+    "propertyOverrides" : {
+      "isVisible" : true
+    },
+    "targetId" : "d5b97bcc-7937-45aa-b3ae-0d28c0ec2baf",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "CCP_AccountSite_Posp_New_ccp_FlujoVentasEquipoAcordeon_lwc_Component",
+  "id" : "13d517d4-c12a-43ad-a0e1-f1c1bc2c00db",
+  "type" : "experienceVariation"
+}

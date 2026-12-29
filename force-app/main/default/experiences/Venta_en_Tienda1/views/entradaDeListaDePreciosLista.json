@@ -1,0 +1,23 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "5cbca4e8-dbac-4a3c-82a0-b3edc5865d06",
+  "label" : "Entrada de lista de precios Lista",
+  "regions" : [ {
+    "id" : "eb515317-8962-4e51-9e44-813f3e18189e",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "2eaa500b-1b48-4fce-bc00-7afcac693ab9",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "06afe988-47d2-4a40-931c-74e5f712ee28",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-01u"
+}

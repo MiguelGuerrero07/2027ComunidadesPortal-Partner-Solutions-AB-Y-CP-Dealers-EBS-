@@ -1,0 +1,12 @@
+{
+  "activeViewId" : null,
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "MiTienda__c",
+  "id" : "20cfbb5b-aad9-469a-a36d-e72d8e73cd40",
+  "label" : "MiTienda",
+  "pageAccess" : "UseParent",
+  "routeType" : "custom-mitienda",
+  "type" : "route",
+  "urlPrefix" : "mitienda"
+}

@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "178b4ee2-a5f9-49a7-98aa-ebef9034dcb7",
+    "propertyOverrides" : {
+      "activeViewId" : "d1a517e2-37c1-4604-8628-147d72d7d2aa"
+    },
+    "targetId" : "032c2ae5-69ce-46f6-832f-a784741397b0",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Activo_Detalle_CCP_AssetSiteRenoWithoutFlow_Page",
+  "id" : "1801239d-5337-4dba-a0db-655bb04ca5f9",
+  "type" : "experienceVariation"
+}

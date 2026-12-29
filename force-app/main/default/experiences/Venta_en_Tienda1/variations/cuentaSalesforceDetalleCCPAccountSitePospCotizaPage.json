@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "5052d3c3-e6ba-49a2-9d59-ad07141ec12e",
+    "propertyOverrides" : {
+      "activeViewId" : "f0f1355f-b5f8-472c-b402-b531e44dbadd"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_CCP_AccountSite_Posp_Cotiza_Page",
+  "id" : "863ebc56-874a-4595-9a1e-4e10100cf491",
+  "type" : "experienceVariation"
+}

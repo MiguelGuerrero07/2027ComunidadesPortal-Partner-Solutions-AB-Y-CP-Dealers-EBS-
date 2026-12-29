@@ -1,0 +1,129 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsTwoCol48Layout",
+  "dataProviders" : [ ],
+  "id" : "4778f0c5-966f-4484-9e94-952277ee45c8",
+  "label" : "Tienda Detalle",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "0037938a-43f8-4163-91ee-11a1abc81a45",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "6f823405-46e5-49d4-abb6-25a6ba85a28b",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "1a878c14-67e3-4a09-944a-7aeef6992a44",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "63bef955-2fc9-4155-b019-6b5eb5f1d295",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Relacionado"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "1a878c14-67e3-4a09-944a-7aeef6992a44",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:relatedRecords",
+          "id" : "17033eb3-ee5b-4cb3-ae94-6890143c902b",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "63bef955-2fc9-4155-b019-6b5eb5f1d295",
+        "regionLabel" : "Relacionado",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "17ba98fc-d5ea-49fe-b6a4-97be186f4db0",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "9c284a6f-5d6b-42c2-901f-3b8448c5b5b2",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "666bd6fe-369a-4967-8256-a74380779979",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5e8c345a-b5b4-4303-94f9-7dbba81a151c",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "1ff85d28-364b-4f32-9239-8dbf93bc6cad",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "81799663-8813-49c1-beb4-032a95799b83",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Detalles"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "1ff85d28-364b-4f32-9239-8dbf93bc6cad",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "affa9670-0060-4289-917d-7c7d6b2013a9",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "81799663-8813-49c1-beb4-032a95799b83",
+        "regionLabel" : "Detalles",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "726d40aa-634e-4853-b355-f71f85cc74ce",
+    "regionName" : "sidebar",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-a20"
+}

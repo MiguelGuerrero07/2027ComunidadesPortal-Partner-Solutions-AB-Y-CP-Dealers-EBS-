@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "cee2940a-4827-46db-a3eb-66aa2650a061",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Tarea_Lista__c",
+  "id" : "1b576210-c140-4e50-84ee-073245bb119e",
+  "label" : "Tarea Lista",
+  "routeType" : "list-00T",
+  "type" : "route",
+  "urlPrefix" : "task"
+}

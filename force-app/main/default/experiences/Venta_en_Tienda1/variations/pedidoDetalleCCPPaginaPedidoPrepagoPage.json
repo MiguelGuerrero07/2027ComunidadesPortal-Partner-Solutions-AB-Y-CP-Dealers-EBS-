@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "9a15ba63-8aab-4f46-b4c2-907f353f1d31",
+    "propertyOverrides" : {
+      "activeViewId" : "601195a4-d5cf-4839-ad79-213ab51e0449"
+    },
+    "targetId" : "757dc0e9-fdf5-451b-9c14-b7a953dc2233",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Pedido_Detalle_CCP_PaginaPedidoPrepago_Page",
+  "id" : "2d4ee87d-444c-4b77-ae48-6b79f4dca58e",
+  "type" : "experienceVariation"
+}

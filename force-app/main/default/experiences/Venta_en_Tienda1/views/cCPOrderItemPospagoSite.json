@@ -1,0 +1,100 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsTwoCol66Layout",
+  "dataProviders" : [ ],
+  "id" : "137485c8-9039-4565-a9d7-d013ecb96f0e",
+  "label" : "CCP_OrderItem_PospagoSite",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "661673d9-51e7-4374-ab73-25bb4620a579",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "c752c36b-1e44-4ae9-85e8-5ce4508c474a",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_VerFactura_lwc",
+      "id" : "c37b0990-7d07-40b1-8e31-b8edc21ee042",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "f4b60326-8de2-48fa-92af-38ae7c85d779",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "e6ef796b-2f65-4968-b6d4-356af4721719",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "b99faaf5-ffdd-46d9-bca1-1e26a293b932",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "1",
+            "tabName" : "Detalles"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "e6ef796b-2f65-4968-b6d4-356af4721719",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "d87186cf-338f-4de9-bd5c-e974ac9aa979",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "b99faaf5-ffdd-46d9-bca1-1e26a293b932",
+        "regionLabel" : "Detalles",
+        "regionName" : "1",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "5817d3bf-f809-4e24-b8f5-a6cea96c61fc",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "id" : "7336fe34-13be-4025-a963-32c8bd8f2880",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "e8332479-ab4c-42fc-9630-da3f2d0f1d8d",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "768171ab-806d-42a9-9f8b-1462046ff4b4",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-802"
+}

@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "74cd3195-2e9c-4326-9cc6-7842da995739",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Pedido_Detalle__c",
+  "id" : "757dc0e9-fdf5-451b-9c14-b7a953dc2233",
+  "label" : "Pedido Detalle",
+  "routeType" : "detail-801",
+  "type" : "route",
+  "urlPrefix" : "order"
+}

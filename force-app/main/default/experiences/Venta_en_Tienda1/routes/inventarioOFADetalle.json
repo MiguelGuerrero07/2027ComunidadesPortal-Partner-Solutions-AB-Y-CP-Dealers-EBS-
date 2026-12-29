@@ -1,0 +1,12 @@
+{
+  "activeViewId" : "b7d2c81d-c923-4b26-94a0-1757c76838cd",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Inventario_OFA_Detalle__c",
+  "id" : "1bddc305-26dc-49c2-8811-c501db2f09fc",
+  "label" : "Inventario OFA Detalle",
+  "objectApiName" : "CCP_InventarioOFA__c",
+  "routeType" : "detail-a1y",
+  "type" : "route",
+  "urlPrefix" : "ccp-inventarioofa"
+}

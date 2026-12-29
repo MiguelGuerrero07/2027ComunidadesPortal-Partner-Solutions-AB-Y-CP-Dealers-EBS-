@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "8510c40d-11e1-467f-bcea-ee1f1d2791d2",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Pedido_Lista_relacionada__c",
+  "id" : "36113220-8662-4d4d-b9cf-3156bc1a7bf4",
+  "label" : "Pedido Lista relacionada",
+  "routeType" : "relatedlist-801",
+  "type" : "route",
+  "urlPrefix" : "order"
+}

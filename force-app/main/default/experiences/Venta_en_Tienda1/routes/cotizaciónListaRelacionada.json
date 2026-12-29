@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "9c77440d-337d-4f38-ad22-c901bf769df0",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "relatedlist_0Q0__c",
+  "id" : "aa3e984b-9312-403b-97ed-29ffc64d224e",
+  "label" : "Cotización Lista relacionada",
+  "routeType" : "relatedlist-0Q0",
+  "type" : "route",
+  "urlPrefix" : "quote"
+}

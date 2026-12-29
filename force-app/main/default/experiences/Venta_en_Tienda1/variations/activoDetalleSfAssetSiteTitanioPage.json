@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "d69c3d7b-63ad-48ae-8979-3d79f1aa1a43",
+    "propertyOverrides" : {
+      "activeViewId" : "936959a8-bf52-4255-83ea-eda81b46320d"
+    },
+    "targetId" : "032c2ae5-69ce-46f6-832f-a784741397b0",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Activo_Detalle_Sf_AssetSite_Titanio_Page",
+  "id" : "7253632e-097c-4024-912c-43a1546d5178",
+  "type" : "experienceVariation"
+}

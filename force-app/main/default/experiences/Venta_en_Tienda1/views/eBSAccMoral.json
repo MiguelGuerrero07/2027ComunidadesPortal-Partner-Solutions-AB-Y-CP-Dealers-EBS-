@@ -1,0 +1,184 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsTwoCol84Layout",
+  "dataProviders" : [ ],
+  "id" : "2edbdb79-41ee-431e-be4b-7e6281eadc1f",
+  "label" : "EBS_AccMoral",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "45c6939e-d6de-4d1b-9066-42a9ca38ae17",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2a315517-79eb-4e25-af52-7bb6732d9228",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "tabsetConfig" : {
+          "UUID" : "be946f51-5414-4544-9b08-1ef09589d5b4",
+          "activeTab" : "",
+          "tabs" : [ {
+            "UUID" : "550ae941-b61c-432e-9b63-b256c6b93f01",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "f7177",
+            "tabName" : "Detalles"
+          }, {
+            "UUID" : "0e629fd9-a416-4b55-a65a-f425896ff290",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "2",
+            "tabName" : "Relacionado"
+          }, {
+            "UUID" : "c85b3a64-1d4a-4e0f-a39a-380bd1ecab54",
+            "allowGuestUser" : false,
+            "locked" : false,
+            "seedComponents" : [ ],
+            "tabKey" : "de688",
+            "tabName" : "Noticias"
+          } ],
+          "useOverflowMenu" : false
+        }
+      },
+      "componentName" : "forceCommunity:tabset",
+      "id" : "be946f51-5414-4544-9b08-1ef09589d5b4",
+      "regions" : [ {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "componentName" : "forceCommunity:recordDetail",
+          "id" : "2ac020e4-29f3-46ed-9dea-52b72ec0acd8",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "550ae941-b61c-432e-9b63-b256c6b93f01",
+        "regionLabel" : "Detalles",
+        "regionName" : "f7177",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "recordId" : "{!recordId}",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:relatedRecords",
+          "id" : "3e92f23c-dafb-48a9-9451-1cefda92a115",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "0e629fd9-a416-4b55-a65a-f425896ff290",
+        "regionLabel" : "Relacionado",
+        "regionName" : "2",
+        "renditionMap" : { },
+        "type" : "region"
+      }, {
+        "components" : [ {
+          "componentAttributes" : {
+            "context" : "RECORD",
+            "recordId" : "{!recordId}",
+            "width" : "MEDIUM"
+          },
+          "componentName" : "forceCommunity:feedPublisher",
+          "id" : "955a7f04-735e-4315-a67f-19f387e8de68",
+          "renditionMap" : { },
+          "type" : "component"
+        }, {
+          "componentAttributes" : {
+            "canChangeSorting" : true,
+            "defaultFilter" : "",
+            "defaultSortOrderHomeFeed" : "Relevance",
+            "defaultSortOrderTopicsFeed" : "Relevance",
+            "feedDesign" : "DEFAULT",
+            "hasFeedSearch" : true,
+            "subjectId" : "{!recordId}",
+            "type" : "Record"
+          },
+          "componentName" : "forceCommunity:forceCommunityFeed",
+          "id" : "f6aa9cd5-d7ec-40ce-a46a-6280d4bf74f2",
+          "renditionMap" : { },
+          "type" : "component"
+        } ],
+        "id" : "c85b3a64-1d4a-4e0f-a39a-380bd1ecab54",
+        "regionLabel" : "Noticias",
+        "regionName" : "de688",
+        "renditionMap" : { },
+        "type" : "region"
+      } ],
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "2eed2347-787b-4b67-9e1c-82a2f419c4f9",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "553c0480-83b3-4334-bef6-d9727d59b144",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "2b0c51a8-b470-4cb4-9d03-82b83b5dada6",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "8cfb1ee9-66b9-48a5-a223-f68d7227b290",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : { },
+      "componentName" : "c:ccp_CreaOportunidadEBSLegado",
+      "id" : "b74700e3-fa1a-4783-a95b-c7c361ebe03d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}",
+        "width" : "MEDIUM"
+      },
+      "componentName" : "forceCommunity:relatedRecords",
+      "id" : "0b6354f0-9395-4e0a-b3e9-773aa6097b36",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0b9f140b-5125-40dc-92e2-a1c8e4145578",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_ActivosCliente_lwc",
+      "id" : "f4b67c6c-dd97-42ff-b02a-0a76cb60604f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "b25b9cbe-0376-4465-b039-00ccefe038e6",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-001"
+}

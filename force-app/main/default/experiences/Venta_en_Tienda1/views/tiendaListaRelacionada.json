@@ -1,0 +1,39 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "3ff3e822-89c7-4a9d-89c0-0b4db032f7ef",
+  "label" : "Tienda Lista relacionada",
+  "regions" : [ {
+    "id" : "c1056093-13a3-4478-870f-54e7b8efd3be",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customTitle" : "",
+        "parentRecordId" : "{!recordId}",
+        "relatedListName" : "{!relationshipApiName}",
+        "showBreadCrumbs" : true,
+        "showCustomTitle" : false,
+        "showManualRefreshButton" : true,
+        "showRowNumbers" : true
+      },
+      "componentName" : "forceCommunity:relatedList",
+      "id" : "4d99e11d-1347-403a-a366-c8b1105f2176",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "00645463-a774-4e9c-aa68-59e9662ee818",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "99a2efe4-2140-4194-bef6-f5d53d7d193f",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "relatedlist-a20"
+}

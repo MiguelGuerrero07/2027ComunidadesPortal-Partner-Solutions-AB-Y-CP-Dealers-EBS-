@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "ed80d6a6-7f4d-4df2-b26e-8a6b61c58e90",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Activo_Lista__c",
+  "id" : "95d75be6-bb62-4006-85e3-ca5a3d688325",
+  "label" : "Activo Lista",
+  "routeType" : "list-02i",
+  "type" : "route",
+  "urlPrefix" : "asset"
+}

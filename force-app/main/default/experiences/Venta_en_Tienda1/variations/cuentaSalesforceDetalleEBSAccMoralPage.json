@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "0f4d66b9-1e68-4b67-b0e4-113cc3c39c8f",
+    "propertyOverrides" : {
+      "activeViewId" : "2edbdb79-41ee-431e-be4b-7e6281eadc1f"
+    },
+    "targetId" : "8b480a17-5440-4c22-8224-c2aadd761676",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Cuenta_Salesforce_Detalle_EBS_AccMoral_Page",
+  "id" : "eff1ec7f-90e6-4cbf-a51f-34ea61a85f3b",
+  "type" : "experienceVariation"
+}

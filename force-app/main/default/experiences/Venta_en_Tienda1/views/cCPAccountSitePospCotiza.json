@@ -1,0 +1,133 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsThreeCol363Layout",
+  "dataProviders" : [ ],
+  "id" : "f0f1355f-b5f8-472c-b402-b531e44dbadd",
+  "label" : "CCP_AccountSite_Posp_Cotiza",
+  "regions" : [ {
+    "components" : [ {
+      "componentAttributes" : {
+        "field01Name" : "Name",
+        "field02Name" : "PersonEmail",
+        "field03Name" : "PersonHomePhone",
+        "field04Name" : "CCP_RFC__c",
+        "field05Name" : "CCP_CURP__pc",
+        "field06Name" : "CCP_TipoCliente__pc",
+        "field07Name" : "",
+        "field08Name" : "",
+        "objectIcon" : "standard:checkout",
+        "objectName" : "Account",
+        "panelTitle" : "Cuenta Cotización"
+      },
+      "componentName" : "c:CCP_CompactLayout_lcp",
+      "id" : "f740d27d-4059-4642-a642-4fd25a02027c",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "iccidMinimunNumberOfDigits" : 18,
+        "imeiExactNumberOfDigits" : 15,
+        "objectApiName" : "Account",
+        "recordId" : "{!recordId}",
+        "validateSku" : true
+      },
+      "componentName" : "c:ccp_FlujoVentasEquipoAcordeon_lwc",
+      "id" : "9515ab12-db34-4b1f-94ee-19bedc1a606d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "c:ccp_GeneradorPDF_lwc",
+      "id" : "26182c13-a009-4d26-9400-3bce855bf32f",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "08645ebc-0667-4525-b491-87ce97599e60",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "7d405bc2-aa9a-40cf-9ee4-2053b1e83fb7",
+    "regionName" : "sidebar",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "mascot" : "cambianauta1.png",
+        "textTip" : "¡La vista 360 estará disponible en clientes con lineas Activas!"
+      },
+      "componentName" : "c:ccp_MascotWithTip_lwc",
+      "id" : "38d31eec-64e1-4ce3-9798-c778728d564b",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : { },
+      "componentName" : "c:ccp_CreaClientePospagoDesdeFlow_lwc",
+      "id" : "64de7485-9be7-48c3-b3a2-f7577659d80e",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "95820a1c-8ed2-4387-917d-b42517dfb02f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "defaultNumberofRecordsToDisplay" : 4,
+        "defaultRecordType" : "",
+        "displayType" : "Tile 1",
+        "filter" : "",
+        "hideOnNoRecord" : false,
+        "iconName" : "standard:opportunity",
+        "layoutType" : "2 Columns",
+        "maxNumberofRecordsToDisplay" : 50,
+        "newRecord" : "",
+        "objectAPIName" : "Opportunity",
+        "parentField" : "AccountId",
+        "parentObjectIdField" : "Id",
+        "relatedListName" : "CCP_OportunidadesPospago",
+        "showHeader" : true,
+        "showMenuAction" : false,
+        "showRefreshButton" : true,
+        "sort" : "CreatedDate DESC",
+        "title" : "Oportunidades"
+      },
+      "componentName" : "CMTD:EnhancedRelatedList",
+      "id" : "77a1c40e-4eb3-4fca-8d31-2df66624a4dd",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "43cb8535-df5b-471c-a5d2-5f2a8ecd24be",
+    "regionName" : "sidebarAlt",
+    "type" : "region"
+  }, {
+    "id" : "7bbe7fe8-ad93-4ea4-8a84-040f4d0976ce",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "ed1a88ae-095e-4ea9-9d30-e211e3b0dabb",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "045bf63a-25c3-4cca-89a5-f2b7d7b67584",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-001"
+}

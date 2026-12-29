@@ -1,0 +1,38 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "7133aea6-0753-4155-89f8-097d4b4f4e24",
+  "label" : "MiTienda",
+  "regions" : [ {
+    "id" : "32ec7a96-8c07-467d-bd38-c58594b1d950",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "id" : "77764ab0-6121-49cf-b28c-2023d9435abd",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "db8d4eb8-988f-418f-8c1f-2cb5aaf9e18b",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "MiTienda"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "cb7fd907-6e7c-493d-9624-40206798c3bc",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "1dfcffb6-fdea-4052-b610-4870b60254a9",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "custom-mitienda"
+}

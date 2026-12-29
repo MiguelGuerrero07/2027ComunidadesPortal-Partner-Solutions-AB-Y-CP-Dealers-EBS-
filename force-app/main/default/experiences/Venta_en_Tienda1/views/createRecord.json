@@ -1,0 +1,33 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "d5bde711-45b9-45f0-bda8-ee365ea61d87",
+  "label" : "Create Record",
+  "regions" : [ {
+    "id" : "c7650b3c-be3e-4601-ac2a-5316e60768d3",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "actionApiName" : "{!actionApiName}"
+      },
+      "componentName" : "forceCommunity:createRecordForm",
+      "id" : "cecfaf43-41d7-497f-b0be-a67fce0192eb",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "198c4545-e466-4563-9879-5c3b42a0bdd3",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "5280f72c-f89c-46ec-970d-6e51a44631a7",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "createrecord"
+}

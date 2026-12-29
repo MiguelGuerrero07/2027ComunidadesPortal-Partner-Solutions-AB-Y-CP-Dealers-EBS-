@@ -1,0 +1,11 @@
+{
+  "activeViewId" : "74cd3195-2e9c-4326-9cc6-7842da995739",
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "configurationTags" : [ ],
+  "devName" : "Activo_Detalle__c",
+  "id" : "032c2ae5-69ce-46f6-832f-a784741397b0",
+  "label" : "Activo Detalle",
+  "routeType" : "detail-02i",
+  "type" : "route",
+  "urlPrefix" : "asset"
+}

@@ -1,0 +1,66 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "bd569417-e3ad-40f8-8dd2-c4491dca12a4",
+  "label" : "Producto Oportunidad Detalle",
+  "regions" : [ {
+    "id" : "51d8df01-be81-4f16-a79f-323a9d967ece",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "recordId" : "{!recordId}"
+      },
+      "componentName" : "forceCommunity:recordHeadline",
+      "id" : "adc554e4-a8fd-4dc7-929e-13715c2f8ed9",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    }, {
+      "componentAttributes" : {
+        "detailsTabLabel" : "Details",
+        "discussionsTabLabel" : "Feed",
+        "recordId" : "{!recordId}",
+        "relatedTabLabel" : "Related",
+        "showLegacyActivityComposer" : false,
+        "tab1Type" : "details",
+        "tab2Type" : "related",
+        "tab3Type" : "chatter",
+        "tab4Type" : "none",
+        "timelineTabLabel" : "Activity"
+      },
+      "componentName" : "forceCommunity:recordHomeTabs",
+      "id" : "cf4d6629-659f-4d42-987b-019e14cbe602",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "0059ce36-032d-4f51-bc36-2ed0cf03b4f3",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "3d35a103-a91e-4a42-81fe-9bc78c450b6f",
+    "regionName" : "footer",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "customHeadTags" : "",
+        "description" : "",
+        "title" : "{!Record._Object}: {!Record._Title}"
+      },
+      "componentName" : "forceCommunity:seoAssistant",
+      "id" : "64f9a90a-1bd6-4c35-b53f-dcb9733b5037",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "cd5a12ff-65ea-44ed-b5c8-3c1ff6c27a82",
+    "regionName" : "sfdcHiddenRegion",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "detail-a1h"
+}

@@ -1,0 +1,13 @@
+{
+  "componentVariants" : [ {
+    "id" : "32b2a275-3d1f-4a03-909e-dd952f5d3e85",
+    "propertyOverrides" : {
+      "activeViewId" : "58e775f3-4442-4637-ae5e-68633aecb4d4"
+    },
+    "targetId" : "032c2ae5-69ce-46f6-832f-a784741397b0",
+    "type" : "componentVariant"
+  } ],
+  "developerName" : "Activo_Detalle_CCP_PaginaActivoPrepago_1_Page",
+  "id" : "cb6f7c05-ae62-4455-b48d-0629c062f80c",
+  "type" : "experienceVariation"
+}

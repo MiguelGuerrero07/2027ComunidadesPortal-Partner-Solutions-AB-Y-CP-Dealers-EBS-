@@ -1,0 +1,46 @@
+{
+  "appPageId" : "9caaf7ee-01c9-4a90-8aad-101152fc999a",
+  "componentName" : "siteforce:sldsOneColLayout",
+  "dataProviders" : [ ],
+  "id" : "3d5b83fe-8290-4e1a-9dbd-d923df4197cb",
+  "label" : "Mis oportunidades",
+  "regions" : [ {
+    "id" : "c708f3bb-fa4b-43e6-9a08-418463085b24",
+    "regionName" : "header",
+    "type" : "region"
+  }, {
+    "components" : [ {
+      "componentAttributes" : {
+        "enableInlineEdit" : false,
+        "filterName" : "MyOpportunities",
+        "layout" : "FULL",
+        "pageSize" : 25,
+        "scope" : "Opportunity",
+        "showActionBar" : false,
+        "showChartsPanel" : true,
+        "showDisplay" : "showall",
+        "showFilterPanel" : true,
+        "showImageIcon" : true,
+        "showManualRefreshButton" : true,
+        "showObjectName" : true,
+        "showPinnedList" : true,
+        "showSearchBar" : true
+      },
+      "componentName" : "forceCommunity:objectHome",
+      "id" : "29cc9655-0067-4ea7-a6cc-c9b1186ea63d",
+      "renderPriority" : "NEUTRAL",
+      "renditionMap" : { },
+      "type" : "component"
+    } ],
+    "id" : "a19431da-d6bb-4a71-965b-cf04e3376f0f",
+    "regionName" : "content",
+    "type" : "region"
+  }, {
+    "id" : "3512d195-e291-49b3-90f9-752b4d53e39d",
+    "regionName" : "footer",
+    "type" : "region"
+  } ],
+  "themeLayoutType" : "Inner",
+  "type" : "view",
+  "viewType" : "list-006"
+}
